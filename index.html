@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadeen A N | Cybersecurity Specialist & PenTester Portfolio</title>
+  <meta name="description"
+    content="Official portfolio of Nadeen A N, a BCA graduate specializing in Cybersecurity, Ethical Hacking, Penetration Testing, and Networking based in Kochi, Kerala.">
+  <meta name="keywords"
+    content="Nadeen A N, Cybersecurity, Ethical Hacking, Penetration Testing, VAPT, BCA, Kochi, Kerala, Python, LearnLens, BloodLink">
+  <meta name="author" content="Nadeen A N">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Background Grid & Scanline FX -->
+  <div class="cyber-grid-bg"></div>
+  <div class="cyber-scanlines"></div>
+
+  <!-- Telemetry Diagnostic Top Bar -->
+  <header class="telemetry-bar">
+    <div class="telemetry-container">
+      <div class="telemetry-left">
+        <span class="telemetry-item"><i class="fa-solid fa-location-dot text-green"></i> KOCHI, KERALA [IN]</span>
+        <span class="telemetry-divider">|</span>
+        <span class="telemetry-item status-pulse"><span class="pulse-dot"></span> SEEKING INTERNSHIP / ENTRY VAPT
+          ANALYST</span>
+      </div>
+      <div class="telemetry-right">
+        <span class="telemetry-item" id="utc-clock"><i class="fa-regular fa-clock"></i> 00:00:00</span>
+        <span class="telemetry-divider">|</span>
+        <span class="telemetry-item text-green"><i class="fa-solid fa-shield-halved"></i> NADEEN_SEC_CONSOLE</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary Navigation Bar -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-bracket">[</span><span class="brand-name">NADEEN A N</span><span
+          class="brand-bracket">]</span>
+        <span class="brand-role">// CYBERSEC</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link"><span class="nav-num">01.</span> ABOUT</a></li>
+        <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span> SKILLS</a></li>
+        <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span> PROJECTS</a></li>
+        <li><a href="#education" class="nav-link"><span class="nav-num">04.</span> EDUCATION</a></li>
+        <li><a href="#contact" class="nav-link"><span class="nav-num">05.</span> CONTACT</a></li>
+      </ul>
+
+      <!-- Prominent Glowing HIRE ME Email Action -->
+      <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="btn btn-hire-me nav-cta"
+        target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-envelope-open-text"></i> HIRE ME
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="section-container hero-grid">
+      <!-- Left Hero Content -->
+      <div class="hero-content">
+        <div class="hero-status-pill font-mono">
+          <span class="pulse-dot"></span> AVAILABLE FOR CYBERSECURITY & VAPT ROLES
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-surname">NADEEN</span>
+          <span class="hero-name text-green">A N</span>
+        </h1>
+
+        <div class="hero-role-line font-mono">
+          <span class="role-lbl">role:</span> <span class="role-val text-white">Penetration Testing & Ethical Hacking
+            Student</span><span class="t-cursor">_</span>
+        </div>
+
+        <p class="hero-bio-short">
+          BCA student specializing in offensive and defensive security methodology, Linux administration, networking
+          protocols, and vulnerability analysis. Based in Kochi, Kerala.
+        </p>
+
+        <!-- Metrics Row -->
+        <div class="hero-badges-row">
+          <span class="ref-badge badge-green font-mono">● BCA GRADUATE (2026)</span>
+          <span class="ref-badge badge-amber font-mono">● 89% HSC ACADEMIC</span>
+          <span class="ref-badge badge-red font-mono">● 3 FEATURED PROJECTS</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="btn btn-solid-green"
+            target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-envelope"></i> GET IN TOUCH
+          </a>
+          <a href="#projects" class="btn btn-outline-box">
+            <i class="fa-solid fa-folder-open"></i> VIEW PROJECTS
+          </a>
+          <button id="download-cv-btn" class="btn btn-ghost">
+            <i class="fa-solid fa-file-arrow-down"></i> RESUME INFO
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Interactive Cyber Terminal Widget -->
+      <div class="hero-terminal">
+        <div class="terminal-header">
+          <div class="terminal-buttons">
+            <span class="btn-dot dot-red"></span>
+            <span class="btn-dot dot-yellow"></span>
+            <span class="btn-dot dot-green"></span>
+          </div>
+          <div class="terminal-title font-mono">terminal@nadeen ~ bash</div>
+        </div>
+        <div class="terminal-body" id="terminal-output">
+          <div class="terminal-line">
+            <span class="t-prompt">▶</span> <span class="t-cmd">whoami</span>
+          </div>
+          <div class="terminal-res text-green font-bold">Nadeen A N</div>
+
+          <div class="terminal-line mt-3">
+            <span class="t-prompt">▶</span> <span class="t-cmd">cat role.txt</span>
+          </div>
+          <div class="terminal-res text-light-gray font-mono">
+            BCA Student (2023-2026) | Al-Ameen College / MG University<br>
+            Focus: Ethical Hacking, Penetration Testing & Networking
+          </div>
+
+          <div class="terminal-line mt-3">
+            <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
+          </div>
+          <div class="terminal-res font-mono">
+            <span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span
+              class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span
+              class="text-green font-bold">VirtualTreasureHunt/</span>
+          </div>
+
+          <div class="terminal-line mt-3">
+            <span class="t-prompt">▶</span> <span class="t-cmd">cat stats.json</span>
+          </div>
+          <div class="terminal-res font-mono">
+            <span class="t-brace">{</span><br>
+            &nbsp;&nbsp;<span class="t-key">"verified_projects":</span> <span class="t-val-green">"3"</span>,<br>
+            &nbsp;&nbsp;<span class="t-key">"education":</span> <span class="t-val-green">"BCA '26 (6.28
+              CGPA)"</span>,<br>
+            &nbsp;&nbsp;<span class="t-key">"hsc_score":</span> <span class="t-val-green">"89%"</span>,<br>
+            &nbsp;&nbsp;<span class="t-key">"location":</span> <span class="t-val-green">"Kochi, Kerala, IN"</span><br>
+            <span class="t-brace">}</span>
+          </div>
+
+          <div class="terminal-line mt-3" id="terminal-cursor-line">
+            <span class="t-prompt">▶</span> <span class="t-cmd">./run_recon.sh</span><span class="t-cursor">_</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding bg-console-navy">
+    <div class="section-container">
+      <div class="about-section-tag-row">
+        <span class="section-tag">// 01 . ABOUT ME</span>
+        <div class="section-accent-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left Column Narrative -->
+        <div class="about-narrative">
+          <h2 class="about-main-headline">
+            SECURITY <span class="text-green">ENTHUSIAST.</span><br>
+            BCA <span class="text-green">GRADUATE.</span>
+          </h2>
+
+          <p class="about-p">
+            I am a <strong class="text-white">Bachelor of Computer Application (BCA)</strong> student at <strong
+              class="text-white">Al-Ameen College, Edathala</strong> (affiliated with <strong class="text-white">Mahatma
+              Gandhi University</strong>), set to graduate in 2026. My core technical interest lies at the intersection
+            of <strong class="text-green">Offensive Security, Vulnerability Assessment, and Networking</strong>.
+          </p>
+
+          <!-- Reference Callout Quote Box -->
+          <div class="about-quote-box">
+            <em>"Offense informs defense — and I am building my technical foundation mastering both sides of the
+              security equation."</em>
+          </div>
+
+          <p class="about-p">
+            Throughout my academic journey, I have cultivated hands-on familiarity with essential security
+            methodologies, Linux system administration, and networking fundamentals including <strong
+              class="text-green">IP, DNS, HTTP/HTTPS, and TCP/UDP protocols</strong>, alongside basic programming in
+            <strong class="text-white">Python</strong>.
+          </p>
+
+          <!-- Bottom Quick Stats Row -->
+          <div class="about-stats-grid">
+            <div class="about-stat-item">
+              <span class="stat-lbl text-green">LOCATION</span>
+              <span class="stat-val text-white">Kochi, Kerala, India</span>
+            </div>
+            <div class="about-stat-item">
+              <span class="stat-lbl text-green">EMAIL</span>
+              <a href="mailto:nadeen0x@gmail.com" class="stat-val text-white">nadeen0x@gmail.com</a>
+            </div>
+            <div class="about-stat-item">
+              <span class="stat-lbl text-green">ACADEMIC</span>
+              <span class="stat-val text-white">BCA '26 (MG University)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column Photo Container -->
+        <div class="about-photo-wrapper">
+          <div class="ref-photo-container">
+            <div class="ref-corner top-left-corner"></div>
+            <div class="ref-corner bottom-right-corner"></div>
+
+            <div class="ref-photo-box">
+              <div class="photo-inner-content">
+                <i class="fa-solid fa-user-ninja ref-ninja-icon text-green"></i>
+                <div class="ref-placeholder-title font-mono text-green">[ PROFILE PHOTO PLACEHOLDER ]</div>
+                <div class="ref-placeholder-sub font-mono">IMAGE SLOTS READY FOR UPLOAD</div>
+              </div>
+
+              <div class="ref-photo-overlay font-mono">
+                <div class="ref-photo-name text-white">Nadeen A N</div>
+                <div class="ref-photo-sub text-slate">BCA '26 · PenTesting Student</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Audit Skills Matrix Section (100% Accurate to User-Provided Skills ONLY) -->
+  <section id="skills" class="section-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 02 . SKILLS MATRIX</span>
+        <h2 class="section-title">TECHNICAL SKILLS & PROFICIENCY MATRIX</h2>
+        <div class="section-accent-line"></div>
+      </div>
+
+      <!-- Skills Category Filter Controls -->
+      <div class="skills-filter-bar">
+        <button class="filter-btn active" data-filter="all">ALL SKILLS</button>
+        <button class="filter-btn" data-filter="security">SECURITY</button>
+        <button class="filter-btn" data-filter="networking">NETWORKING & SYSTEMS</button>
+        <button class="filter-btn" data-filter="dev">DEVELOPMENT</button>
+      </div>
+
+      <!-- Skills Grid (Exactly 4 User-Specified Skill Cards) -->
+      <div class="skills-grid" id="skills-grid">
+
+        <!-- Category 1: Security -->
+        <div class="skill-card" data-category="security">
+          <div class="skill-head">
+            <div class="skill-icon-box text-green"><i class="fa-solid fa-user-shield"></i></div>
+            <span class="skill-status badge-violet">IN PROGRESS / CURRENTLY STUDYING</span>
+          </div>
+          <h3 class="skill-title">Ethical Hacking & Penetration Testing</h3>
+          <p class="skill-desc">Actively studying offensive security concepts, penetration testing methodologies,
+            vulnerability assessment, and threat analysis principles.</p>
+          <div class="skill-tags">
+            <span class="tag">Ethical Hacking</span>
+            <span class="tag">Penetration Testing</span>
+            <span class="tag">Security Auditing</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Networking & Systems -->
+        <div class="skill-card" data-category="networking">
+          <div class="skill-head">
+            <div class="skill-icon-box text-green"><i class="fa-brands fa-linux"></i></div>
+            <span class="skill-status badge-emerald">SOLID / OPERATIONAL</span>
+          </div>
+          <h3 class="skill-title">Linux CLI & System Fundamentals</h3>
+          <p class="skill-desc">Solid command-line navigation, system administration basics, file permissions
+            management, process handling, and Linux environment operations.</p>
+          <div class="skill-tags">
+            <span class="tag">Linux CLI</span>
+            <span class="tag">System Admin</span>
+            <span class="tag">File Rights</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="networking">
+          <div class="skill-head">
+            <div class="skill-icon-box text-green"><i class="fa-solid fa-network-wired"></i></div>
+            <span class="skill-status badge-emerald">SOLID / OPERATIONAL</span>
+          </div>
+          <h3 class="skill-title">Networking Protocols (IP, DNS, HTTP/S, TCP/UDP)</h3>
+          <p class="skill-desc">Solid understanding of core networking fundamentals, IP addressing, DNS resolution,
+            TCP/UDP transport layers, and web application protocols (HTTP/HTTPS).</p>
+          <div class="skill-tags">
+            <span class="tag">IP & Subnetting</span>
+            <span class="tag">DNS</span>
+            <span class="tag">HTTP / HTTPS</span>
+            <span class="tag">TCP / UDP</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Development -->
+        <div class="skill-card" data-category="dev">
+          <div class="skill-head">
+            <div class="skill-icon-box text-amber"><i class="fa-brands fa-python"></i></div>
+            <span class="skill-status badge-amber">BASIC / CURRENTLY LEARNING</span>
+          </div>
+          <h3 class="skill-title">Python Programming</h3>
+          <p class="skill-desc">Basic Python programming for scripting, data handling, simple automation, and computer
+            vision integration logic.</p>
+          <div class="skill-tags">
+            <span class="tag">Python 3</span>
+            <span class="tag">Basic Scripting</span>
+            <span class="tag">Automation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified Case File Projects Section -->
+  <section id="projects" class="section-padding bg-console-navy">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 03 . PROJECTS</span>
+        <h2 class="section-title">VERIFIED FEATURED PROJECTS (3)</h2>
+        <div class="section-accent-line"></div>
+      </div>
+
+      <p class="section-intro">
+        Detailed breakdown of major academic, web application, and hackathon project engagements authored by Nadeen A N.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project 01: LearnLens -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-case-id font-mono">CASE_ID: #01-LEARNLENS</div>
+            <div class="project-type-tag badge-cyan">MAJOR PROJECT</div>
+          </div>
+
+          <!-- Generative Vector SVG Graphic -->
+          <div class="project-graphic-box">
+            <svg viewBox="0 0 400 200" class="project-svg">
+              <rect width="400" height="200" fill="#0B132B" />
+              <circle cx="200" cy="100" r="60" stroke="#00FF66" stroke-width="2" fill="none" stroke-dasharray="4,4" />
+              <circle cx="200" cy="100" r="40" stroke="#00E676" stroke-width="1.5" fill="none" />
+              <line x1="140" y1="100" x2="260" y2="100" stroke="#00FF66" stroke-width="1" />
+              <line x1="200" y1="40" x2="200" y2="160" stroke="#00FF66" stroke-width="1" />
+              <rect x="175" y="85" width="50" height="30" fill="none" stroke="#FFB800" stroke-width="1.5" />
+              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">LEARNLENS
+                // AI ATTENTION DETECTOR</text>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">LearnLens — AI Classroom Attention Detector</h3>
+            <p class="project-summary">
+              A major computer vision and engagement analytics project built to analyze classroom attention and
+              attentiveness metrics using facial detection and visual focus tracking algorithms.
+            </p>
+
+            <ul class="project-bullets">
+              <li><i class="fa-solid fa-angle-right text-green"></i> Real-time facial detection & focus orientation
+                tracking.</li>
+              <li><i class="fa-solid fa-angle-right text-green"></i> Automated engagement analytics generation for
+                educational insights.</li>
+              <li><i class="fa-solid fa-angle-right text-green"></i> Designed to assist instructors in identifying
+                student participation patterns.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">Computer Vision</span>
+              <span class="tech-pill">Analytics</span>
+            </div>
+
+            <button class="btn btn-outline-cyan btn-full modal-trigger" data-modal="modal-learnlens">
+              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 02: BloodLink -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-case-id font-mono">CASE_ID: #02-BLOODLINK</div>
+            <div class="project-type-tag badge-emerald">MINOR PROJECT</div>
+          </div>
+
+          <!-- Generative Vector SVG Graphic -->
+          <div class="project-graphic-box">
+            <svg viewBox="0 0 400 200" class="project-svg">
+              <rect width="400" height="200" fill="#131722" />
+              <path d="M200,50 C230,100 240,130 200,160 C160,130 170,100 200,50 Z" fill="none" stroke="#FF4655"
+                stroke-width="3" />
+              <path d="M160,110 L240,110" stroke="#00FF66" stroke-width="1.5" stroke-dasharray="3,3" />
+              <circle cx="200" cy="110" r="15" fill="none" stroke="#00E676" stroke-width="2" />
+              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">BLOODLINK
+                // EMERGENCY FINDER</text>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">BloodLink — Blood Donor Finder Website</h3>
+            <p class="project-summary">
+              A minor web application project built to bridge the gap between urgent blood seekers and voluntary donors
+              through a clean, accessible digital platform.
+            </p>
+
+            <ul class="project-bullets">
+              <li><i class="fa-solid fa-angle-right text-green"></i> Donor registration and search interface filtered by
+                blood group.</li>
+              <li><i class="fa-solid fa-angle-right text-green"></i> Emergency contact dispatch mechanism with
+                responsive layout.</li>
+              <li><i class="fa-solid fa-angle-right text-green"></i> User-friendly frontend designed for fast access
+                during critical needs.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill">HTML5 / CSS3</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">Web App</span>
+            </div>
+
+            <button class="btn btn-outline-emerald btn-full modal-trigger" data-modal="modal-bloodlink">
+              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 03: Virtual Treasure Hunt Website -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-case-id font-mono">CASE_ID: #03-TREASUREHUNT</div>
+            <div class="project-type-tag badge-amber">ACADEMIC / HACKATHON</div>
+          </div>
+
+          <!-- Generative Vector SVG Graphic -->
+          <div class="project-graphic-box">
+            <svg viewBox="0 0 400 200" class="project-svg">
+              <rect width="400" height="200" fill="#0E1726" />
+              <polygon points="200,40 240,120 160,120" fill="none" stroke="#FFB800" stroke-width="2" />
+              <circle cx="200" cy="90" r="25" stroke="#00FF66" fill="none" stroke-width="1.5" />
+              <line x1="160" y1="150" x2="240" y2="150" stroke="#00E676" stroke-width="2" />
+              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">TREASURE
+                HUNT // HACKATHON WEB APP</text>
+            </svg>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Virtual Treasure Hunt Website</h3>
+            <p class="project-summary">
+              An interactive game web application designed for academic hackathons, featuring multi-stage puzzle
+              solving, clue progression, and dynamic user input validation.
+            </p>
+
+            <ul class="project-bullets">
+              <li><i class="fa-solid fa-angle-right text-amber"></i> Interactive challenge UI with clue-based
+                progression mechanics.</li>
+              <li><i class="fa-solid fa-angle-right text-amber"></i> Real-time client-side answer validation & score
+                tracking.</li>
+              <li><i class="fa-solid fa-angle-right text-amber"></i> Built under hackathon time constraints with
+                responsive feedback.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">HTML5</span>
+              <span class="tech-pill">Logic Games</span>
+            </div>
+
+            <button class="btn btn-outline-amber btn-full modal-trigger" data-modal="modal-treasurehunt">
+              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Record Section -->
+  <section id="education" class="section-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 04 . ACADEMIC RECORDS</span>
+        <h2 class="section-title">VERIFIED EDUCATION TIMELINE</h2>
+        <div class="section-accent-line"></div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Timeline Item 1: BCA -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-degree text-green">Bachelor of Computer Application (BCA)</h3>
+              <span class="timeline-date font-mono">2023 — 2026 (EXPECTED)</span>
+            </div>
+            <div class="timeline-institution font-mono">
+              <i class="fa-solid fa-building-columns"></i> Al-Ameen College, Edathala | Affiliated with Mahatma Gandhi
+              University
+            </div>
+            <div class="timeline-grade-badge font-mono text-emerald">
+              <i class="fa-solid fa-certificate"></i> CGPA: 6.28 / Grade B
+            </div>
+            <p class="timeline-desc">
+              Comprehensive undergraduate program focusing on computer science fundamentals, software engineering,
+              programming paradigms, computer networking, database management systems, and cybersecurity concepts.
+            </p>
+            <div class="timeline-highlights">
+              <span class="tag">Networking</span>
+              <span class="tag">DBMS</span>
+              <span class="tag">Python</span>
+              <span class="tag">Cybersecurity Studies</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: Higher Secondary -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-degree text-white">Higher Secondary Education (HSC)</h3>
+              <span class="timeline-date font-mono">2021 — 2023</span>
+            </div>
+            <div class="timeline-institution font-mono">
+              <i class="fa-solid fa-school"></i> Govt Boys Higher Secondary School, Aluva, Kerala
+            </div>
+            <div class="timeline-grade-badge font-mono text-green">
+              <i class="fa-solid fa-award"></i> ACADEMIC SCORE: 89%
+            </div>
+            <p class="timeline-desc">
+              Completed Higher Secondary education with distinction, demonstrating strong analytical and logical
+              reasoning skills foundational to computer science pursuits.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Section -->
+  <section id="contact" class="section-padding bg-console-navy">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 05 . CONTACT</span>
+        <h2 class="section-title">GET IN TOUCH</h2>
+        <div class="section-accent-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Target Cards -->
+        <div class="contact-cards">
+          <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="contact-card"
+            target="_blank" rel="noopener noreferrer">
+            <div class="card-icon text-green"><i class="fa-solid fa-envelope"></i></div>
+            <div class="card-details">
+              <span class="card-label font-mono">PRIMARY EMAIL (CLICK TO DISPATCH)</span>
+              <span class="card-val font-mono">nadeen0x@gmail.com</span>
+            </div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+
+          <a href="https://linkedin.com/in/nadeen07" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="card-icon text-green"><i class="fa-brands fa-linkedin"></i></div>
+            <div class="card-details">
+              <span class="card-label font-mono">LINKEDIN PROFILE</span>
+              <span class="card-val font-mono">linkedin.com/in/nadeen07</span>
+            </div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+
+          <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="card-icon text-green"><i class="fa-brands fa-github"></i></div>
+            <div class="card-details">
+              <span class="card-label font-mono">GITHUB REPOSITORIES</span>
+              <span class="card-val font-mono">github.com/nadeeen7</span>
+            </div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+
+          <div class="location-box font-mono">
+            <i class="fa-solid fa-location-crosshairs text-emerald"></i>
+            <span>LOCATION: KOCHI, KERALA, INDIA</span>
+          </div>
+        </div>
+
+        <!-- Dispatch Simulator Form -->
+        <div class="contact-form-wrapper">
+          <div class="form-header font-mono">
+            <i class="fa-solid fa-paper-plane text-green"></i> Send a Message
+          </div>
+
+          <form id="contact-form" class="cyber-form">
+            <div class="form-group">
+              <label for="form-name" class="font-mono">Name *</label>
+              <input type="text" id="form-name" required placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="font-mono">Email *</label>
+              <input type="email" id="form-email" required placeholder="name@organization.com">
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" class="font-mono">Subject</label>
+              <input type="text" id="form-subject" placeholder="e.g. Internship Inquiry / Project Discussion">
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="font-mono">MESSAGE *</label>
+              <textarea id="form-message" rows="4" required placeholder="message"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-solid-green btn-full">
+              <i class="fa-solid fa-paper-plane"></i> TRANSMIT MESSAGE
+            </button>
+          </form>
+
+          <div id="form-toast" class="form-toast hidden">
+            <i class="fa-solid fa-circle-check text-emerald"></i> <span id="toast-text">Message transmitted
+              successfully!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Reference Model: Centered Monogram + Social Icons + Nav Links + Copyright) -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+
+      <!-- Professional Footer Wordmark -->
+      <a href="#hero" class="footer-wordmark">
+        <i class="fa-solid fa-shield-halved footer-wordmark-icon"></i>
+        <div class="footer-wordmark-text">
+          <span class="footer-wordmark-name">NADEEN A N</span>
+          <span class="footer-wordmark-role font-mono">Aspiring VAPT Analyst</span>
+        </div>
+      </a>
+
+      <!-- Social Icon Row -->
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/nadeen07" target="_blank" rel="noopener noreferrer" class="footer-social-icon"
+          aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer" class="footer-social-icon"
+          aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="footer-social-icon"
+          aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <!-- Footer Nav Links -->
+      <nav class="footer-nav font-mono">
+        <a href="#about" class="footer-nav-link">About</a>
+        <a href="#skills" class="footer-nav-link">Skills</a>
+        <a href="#projects" class="footer-nav-link">Projects</a>
+        <a href="#education" class="footer-nav-link">Education</a>
+        <a href="#contact" class="footer-nav-link">Contact</a>
+      </nav>
+
+      <!-- Divider -->
+      <div class="footer-divider"></div>
+
+      <!-- Copyright -->
+      <p class="footer-copy font-mono">&copy; 2026 Nadeen A N. All Rights Reserved.</p>
+
+    </div>
+  </footer>
+
+  <!-- Project Modal Overlays -->
+
+  <!-- Modal 1: LearnLens -->
+  <div id="modal-learnlens" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header font-mono">
+        <span class="text-green">// CASE FILE #01</span>
+        <h3>LearnLens — AI Classroom Attention Detector</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-grid font-mono">
+          <div><strong>TYPE:</strong> Major Project</div>
+          <div><strong>TECH:</strong> Python, OpenCV, Computer Vision</div>
+          <div><strong>FOCUS:</strong> Engagement Analytics</div>
+        </div>
+        <hr class="modal-divider">
+        <h4>Project Overview & Capabilities:</h4>
+        <p>
+          LearnLens is a major academic project aimed at automating classroom engagement monitoring using computer
+          vision. By identifying facial orientation, eye gaze indicators, and head posture, the application provides
+          objective analytics regarding student attentiveness during lectures.
+        </p>
+        <h4>Key Technical Features:</h4>
+        <ul>
+          <li>Facial landmark detection and movement tracking using OpenCV.</li>
+          <li>Attention scoring metrics calculation based on gaze direction.</li>
+          <li>Structured data reporting for academic review and teaching optimization.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: BloodLink -->
+  <div id="modal-bloodlink" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header font-mono">
+        <span class="text-emerald">// CASE FILE #02</span>
+        <h3>BloodLink — Blood Donor Finder Website</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-grid font-mono">
+          <div><strong>TYPE:</strong> Minor Project</div>
+          <div><strong>TECH:</strong> HTML5, CSS3, JavaScript</div>
+          <div><strong>FOCUS:</strong> Web Application & Emergency Finder</div>
+        </div>
+        <hr class="modal-divider">
+        <h4>Project Overview & Capabilities:</h4>
+        <p>
+          BloodLink is a web-based community donor network application designed to connect blood seekers with nearby
+          registered voluntary donors. It provides a simple, high-accessibility UI for urgent blood requests.
+        </p>
+        <h4>Key Technical Features:</h4>
+        <ul>
+          <li>Categorized donor search filters by blood type and location.</li>
+          <li>Direct contact dispatch shortcuts for rapid emergency communication.</li>
+          <li>Responsive mobile-first layout built using clean standard web technologies.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Treasure Hunt -->
+  <div id="modal-treasurehunt" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header font-mono">
+        <span class="text-amber">// CASE FILE #03</span>
+        <h3>Virtual Treasure Hunt Website</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-grid font-mono">
+          <div><strong>TYPE:</strong> Academic / Hackathon</div>
+          <div><strong>TECH:</strong> JavaScript, HTML5, CSS3</div>
+          <div><strong>FOCUS:</strong> Interactive Puzzle Game</div>
+        </div>
+        <hr class="modal-divider">
+        <h4>Project Overview & Capabilities:</h4>
+        <p>
+          Developed for an academic hackathon event, this web app delivers a multi-stage interactive puzzle game where
+          participants decipher cybersecurity clues, solve riddles, and progress through security-themed stages.
+        </p>
+        <h4>Key Technical Features:</h4>
+        <ul>
+          <li>Dynamic riddle validation and stage unlock logic in JavaScript.</li>
+          <li>Real-time score tracking and feedback UI.</li>
+          <li>Cyberpunk aesthetics with custom CSS transitions and timer hooks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
