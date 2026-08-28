@@ -58,7 +58,7 @@ function initMobileNav() {
 const termCommands = {
   whoami: `Nadeen A N — BCA Graduate (2023–2026) specializing in Cybersecurity & Networking based in Kochi, Kerala.`,
   skills: `Security: Ethical Hacking & PenTesting (in progress) | Systems: Linux CLI (solid) | Networking: IP, DNS, HTTP/S, TCP/UDP (solid) | Development: Python (basic/learning)`,
-  projects: `[01] LearnLens (AI Attention Detector) | [02] BloodLink (Blood Donor Finder) | [03] Virtual Treasure Hunt Website`,
+  projects: `[01] LearnLens (AI Attention Detector) | [02] BloodLink (Blood Donor Finder) | [03] Virtual Treasure Hunt | [04] SentinelSIEM (SIEM Platform - In Progress)`,
   contact: `Email: nadeen0x@gmail.com | LinkedIn: linkedin.com/in/nadeen07 | GitHub: github.com/nadeeen7`,
   clear: ''
 };
@@ -87,7 +87,7 @@ window.runTermCmd = function (cmdKey) {
         <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
       </div>
       <div class="terminal-res font-mono">
-        <span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-slate">BloodLink/</span> &nbsp;&nbsp;<span class="text-slate">VirtualTreasureHunt/</span>
+        <span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span> &nbsp;&nbsp;<span class="text-green font-bold">SentinelSIEM/</span>
       </div>
 
       <div class="terminal-line mt-3">
@@ -95,7 +95,7 @@ window.runTermCmd = function (cmdKey) {
       </div>
       <div class="terminal-res font-mono">
         <span class="t-brace">{</span><br>
-        &nbsp;&nbsp;<span class="t-key">verified_projects:</span> <span class="t-val-green">"3"</span>,<br>
+        &nbsp;&nbsp;<span class="t-key">total_projects:</span> <span class="t-val-green">"4 (1 In Progress)"</span>,<br>
         &nbsp;&nbsp;<span class="t-key">education:</span> <span class="t-val-green">"BCA '26 (6.28 CGPA)"</span>,<br>
         &nbsp;&nbsp;<span class="t-key">hsc_score:</span> <span class="t-val-green">"89%"</span>,<br>
         &nbsp;&nbsp;<span class="t-key">location:</span> <span class="t-val-green">"Kochi, Kerala, IN"</span><br>
