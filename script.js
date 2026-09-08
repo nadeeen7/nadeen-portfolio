@@ -56,9 +56,9 @@ function initMobileNav() {
    3. Interactive Hero Terminal Command Processor
    -------------------------------------------------------------------------- */
 const termCommands = {
-  whoami: `Nadeen A N — BCA Graduate (2023–2026) specializing in Cybersecurity & Networking based in Kochi, Kerala.`,
-  skills: `Security: Ethical Hacking & PenTesting (in progress) | Systems: Linux CLI (solid) | Networking: IP, DNS, HTTP/S, TCP/UDP (solid) | Development: Python (basic/learning)`,
-  projects: `[01] LearnLens (AI Attention Detector) | [02] BloodLink (Blood Donor Finder) | [03] Virtual Treasure Hunt | [04] SentinelSIEM (SIEM Platform - In Progress)`,
+  whoami: `Nadeen A N — BCA Student (2023–2026) specializing in Defensive Security (SOC / Blue Team), SIEM Monitoring & Networking based in Kochi, Kerala.`,
+  skills: `Defensive Sec: SIEM Concepts, Log Analysis, Threat Detection, Incident Response | Networking: IP, DNS, HTTP/S, TCP/UDP | Systems: Linux CLI | Dev: Python | Offensive Sec: Supporting Knowledge`,
+  projects: `[01] SentinelSIEM (Real-Time SIEM Platform) | [02] LearnLens (AI Attention Detector) | [03] BloodLink (Blood Donor Finder) | [04] Virtual Treasure Hunt`,
   contact: `Email: nadeen0x@gmail.com | LinkedIn: linkedin.com/in/nadeen07 | GitHub: github.com/nadeeen7`,
   clear: ''
 };
@@ -78,16 +78,16 @@ window.runTermCmd = function (cmdKey) {
       <div class="terminal-line mt-3">
         <span class="t-prompt">▶</span> <span class="t-cmd">cat role.txt</span>
       </div>
-      <div class="terminal-res font-mono">
+      <div class="terminal-res text-light-gray font-mono">
         BCA Student (2023-2026) | Al-Ameen College / MG University<br>
-        Focus: Ethical Hacking, Penetration Testing & Networking
+        Focus: Blue Team Ops, SIEM Monitoring & Incident Response
       </div>
 
       <div class="terminal-line mt-3">
         <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
       </div>
       <div class="terminal-res font-mono">
-        <span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span> &nbsp;&nbsp;<span class="text-green font-bold">SentinelSIEM/</span>
+        <span class="text-green font-bold">SentinelSIEM/</span> &nbsp;&nbsp;<span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span>
       </div>
 
       <div class="terminal-line mt-3">
@@ -103,7 +103,7 @@ window.runTermCmd = function (cmdKey) {
       </div>
 
       <div class="terminal-line mt-3" id="terminal-cursor-line">
-        <span class="t-prompt">▶</span> <span class="t-cmd">./run_recon.sh</span><span class="t-cursor">_</span>
+        <span class="t-prompt">▶</span> <span class="t-cmd">./run_monitoring.sh</span><span class="t-cursor">_</span>
       </div>
     `;
     return;
