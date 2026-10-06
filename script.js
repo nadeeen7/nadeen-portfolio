@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initModals();
   initContactForm();
   initScrollSpy();
-  initResumeButton();
 });
 
 /* --------------------------------------------------------------------------
@@ -56,9 +55,9 @@ function initMobileNav() {
    3. Interactive Hero Terminal Command Processor
    -------------------------------------------------------------------------- */
 const termCommands = {
-  whoami: `Nadeen A N — BCA Student (2023–2026) specializing in Defensive Security (SOC / Blue Team), SIEM Monitoring & Networking based in Kochi, Kerala.`,
-  skills: `Defensive Sec: SIEM Concepts, Log Analysis, Threat Detection, Incident Response | Networking: IP, DNS, HTTP/S, TCP/UDP | Systems: Linux CLI | Dev: Python | Offensive Sec: Supporting Knowledge`,
-  projects: `[01] SentinelSIEM (Real-Time SIEM Platform) | [02] LearnLens (AI Attention Detector) | [03] BloodLink (Blood Donor Finder) | [04] Virtual Treasure Hunt`,
+  whoami: `Nadeen A N — BCA Graduate (2026) open to internships and entry-level roles in Cybersecurity, VAPT, Web App Security, and Cloud Security based in Kochi, Kerala.`,
+  skills: `Defensive Sec: SIEM, Incident Response | Offensive Sec: VAPT, Web App Security | Infrastructure: Linux, Networking, Python`,
+  projects: `[01] VaultX (Secure Banking & SIEM) | [02] Forensic Security (In Progress) | [03] LearnLens (AI Attention) | [04] BloodLink | [05] Virtual Treasure Hunt`,
   contact: `Email: nadeen0x@gmail.com | LinkedIn: linkedin.com/in/nadeen07 | GitHub: github.com/nadeeen7`,
   clear: ''
 };
@@ -79,15 +78,16 @@ window.runTermCmd = function (cmdKey) {
         <span class="t-prompt">▶</span> <span class="t-cmd">cat role.txt</span>
       </div>
       <div class="terminal-res text-light-gray font-mono">
-        BCA Student (2023-2026) | Al-Ameen College / MG University<br>
-        Focus: Blue Team Ops, SIEM Monitoring & Incident Response
+        BCA Graduate (2026) | Al-Ameen College / MG University<br>
+        Focus: Cybersecurity, VAPT, Web Security,<br>
+        SOC / Blue Team & Cloud Security
       </div>
 
       <div class="terminal-line mt-3">
         <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
       </div>
       <div class="terminal-res font-mono">
-        <span class="text-green font-bold">SentinelSIEM/</span> &nbsp;&nbsp;<span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span>
+        <span class="text-green font-bold">VaultX/</span> &nbsp;&nbsp;<span class="text-green font-bold">ForensicSecurity/</span> &nbsp;&nbsp;<span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span>
       </div>
 
       <div class="terminal-line mt-3">
@@ -95,9 +95,9 @@ window.runTermCmd = function (cmdKey) {
       </div>
       <div class="terminal-res font-mono">
         <span class="t-brace">{</span><br>
-        &nbsp;&nbsp;<span class="t-key">total_projects:</span> <span class="t-val-green">"4 (1 In Progress)"</span>,<br>
+        &nbsp;&nbsp;<span class="t-key">projects:</span> <span class="t-val-green">"5"</span>,<br>
+        &nbsp;&nbsp;<span class="t-key">cybersecurity_projects:</span> <span class="t-val-green">"2"</span>,<br>
         &nbsp;&nbsp;<span class="t-key">education:</span> <span class="t-val-green">"BCA '26 (6.28 CGPA)"</span>,<br>
-        &nbsp;&nbsp;<span class="t-key">hsc_score:</span> <span class="t-val-green">"89%"</span>,<br>
         &nbsp;&nbsp;<span class="t-key">location:</span> <span class="t-val-green">"Kochi, Kerala, IN"</span><br>
         <span class="t-brace">}</span>
       </div>
@@ -277,15 +277,5 @@ function initScrollSpy() {
 }
 
 /* --------------------------------------------------------------------------
-   8. Resume Metadata Action Button
+   8. (Removed Resume Metadata Action Button)
    -------------------------------------------------------------------------- */
-function initResumeButton() {
-  const btn = document.getElementById('download-cv-btn');
-  if (!btn) return;
-
-  btn.addEventListener('click', () => {
-    if (confirm(`[ RESUME METADATA ]\nCandidate: Nadeen A N\nDegree: BCA (2023-2026) - MG University\nLocation: Kochi, Kerala, IN\nEmail: nadeen0x@gmail.com\n\nWould you like to email Nadeen directly for an official CV copy?`)) {
-      window.location.href = `mailto:nadeen0x@gmail.com?subject=Request%20for%20Resume%20-%20Nadeen%20A%20N`;
-    }
-  });
-}
