@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIPHORA Case Study | Nadeen A. N.</title>
+  <meta name="description" content="Case study for CIPHORA — Digital Forensics & Blockchain-Based Evidence Management System by Nadeen A. N.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141913'/%3E%3Ctext x='14' y='45' font-family='sans-serif' font-weight='700' font-size='36' fill='%23F2ECE0'%3EN%3C/text%3E%3Ccircle cx='48' cy='41' r='4.5' fill='%239DB082'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Nadeen A. N. Home">Nadeen<span class="wordmark-dot">.</span></a>
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer"
+          class="nav-github-btn nav-github-desktop">GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <a href="projects.html" class="case-breadcrumb">← Back to Projects</a>
+        <span class="eyebrow">Case Study 02 · Digital Forensics &amp; Blockchain</span>
+        <h1 class="page-title">CIPHORA — Digital Forensics &amp; Evidence Management</h1>
+        <p class="page-lead">
+          Every Trace Matters. A multi-role digital forensic evidence management platform combining SHA-256 intake
+          hashing, dual-authorization chain-of-custody handshakes, Ed25519 signing, and local Ethereum blockchain
+          anchoring.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="case-meta-label">Category</span>
+            <span class="case-meta-val">Digital Forensics &amp; Blockchain</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Status</span>
+            <span class="case-meta-val">Completed · Local Verified</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Primary Stack</span>
+            <span class="case-meta-val">Flask, React, TS, Ganache</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Repository</span>
+            <a href="https://github.com/nadeeen7/Ciphora" target="_blank" rel="noopener noreferrer"
+              class="text-link">github.com/nadeeen7/Ciphora ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-body">
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">A.</span> Project Overview</h2>
+          <p>
+            CIPHORA is a digital forensic evidence management platform designed to preserve evidence integrity,
+            chain-of-custody traceability, and accountability across Police, Hospitals, Medical Doctors, Forensic
+            Laboratories, Administrators, and Public Verifiers.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">B.</span> Problem Statement</h2>
+          <p>
+            Fragmented spreadsheets, unlinked agency systems, unverified custody handoffs, and silent report overwrites
+            make proving evidence authenticity and reconstructing chain of custody difficult. CIPHORA addresses this
+            with cryptographic SHA-256 baselines, dual-authorization custody handshakes, and on-chain hash anchoring.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">C.</span> Architecture</h2>
+          <p>
+            CIPHORA consists of a React + TypeScript + Vite + Tailwind CSS frontend serving 5 role-based dashboards and
+            a public verification portal (`/verify-exhibit`), backed by a Python Flask + PostgreSQL + Alembic API and a
+            Node/Ethers.js `blockchain-adapter/` anchoring exhibit and report hashes to Solidity contracts on Ganache.
+          </p>
+          <div class="arch-diagram-box">
+            <svg viewBox="0 0 760 210" fill="none" aria-label="CIPHORA system architecture diagram">
+              <rect x="16" y="34" width="168" height="142" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="100" y="64" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">5 Role Dashboards</text>
+              <text x="100" y="88" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">React · TS · Tailwind</text>
+              <text x="100" y="114" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">Police · Hospital · Doctor</text>
+              <text x="100" y="132" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">Lab · Admin · /verify-exhibit</text>
+
+              <path d="M184 105 H232" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="232,101 240,105 232,109" fill="#A4B38A" />
+
+              <rect x="240" y="34" width="180" height="142" rx="10" fill="#1C221A" stroke="#A4B38A" />
+              <text x="330" y="64" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Flask Forensic API</text>
+              <text x="330" y="88" fill="#A4B38A" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">JWT · SHA-256 · Ed25519</text>
+              <text x="330" y="114" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">Dual-Auth Custody</text>
+              <text x="330" y="132" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">7-Vector Continuity Engine</text>
+
+              <path d="M420 75 H468" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="468,71 476,75 468,79" fill="#A4B38A" />
+              <path d="M420 140 H468" stroke="#8F9F76" stroke-width="1.5" />
+              <polygon points="468,136 476,140 468,144" fill="#8F9F76" />
+
+              <rect x="476" y="28" width="130" height="82" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="541" y="58" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">PostgreSQL</text>
+              <text x="541" y="80" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Alembic Migrations</text>
+
+              <rect x="476" y="122" width="268" height="68" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="610" y="150" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Ethers.js Adapter → Ganache</text>
+              <text x="610" y="170" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Solidity Contracts · On-Chain Hash Anchoring</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">D.</span> Key Features</h2>
+          <ul class="detail-bullets">
+            <li><strong>Digital Evidence Management:</strong> Evidence registration, case association, and blocked direct HTTP access to `/static/uploads/*` (`403`).</li>
+            <li><strong>Cryptographic Integrity:</strong> Automatic SHA-256 intake hashing, original hash baselines, modified-file detection, and database-versus-blockchain hash comparison.</li>
+            <li><strong>Blockchain Integration:</strong> Ethereum-compatible Ganache &amp; Ethers.js evidence and report anchoring, transaction tracking, and on-chain integrity verification.</li>
+            <li><strong>Chain of Custody &amp; Role Workflows:</strong> Tokenized dual-authorization custody handshakes, forensic examinations, and dedicated dashboards for Police, Hospital Administrators, Doctors, Laboratories, and System Administrators.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">E.</span> Technology Stack</h2>
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h4>Frontend</h4>
+              <div class="work-tags">
+                <span class="badge">React</span>
+                <span class="badge">TypeScript</span>
+                <span class="badge">Vite</span>
+                <span class="badge">Tailwind CSS</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Backend &amp; Database</h4>
+              <div class="work-tags">
+                <span class="badge">Python</span>
+                <span class="badge">Flask</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">Alembic</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Blockchain &amp; Crypto</h4>
+              <div class="work-tags">
+                <span class="badge">Ganache</span>
+                <span class="badge">Ethers.js</span>
+                <span class="badge">Solidity / Truffle</span>
+                <span class="badge">SHA-256 &amp; Ed25519</span>
+                <span class="badge">JWT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">F.</span> My Contributions</h2>
+          <ul class="detail-bullets">
+            <li>Designed and developed the multi-role digital evidence management platform and custody workflows.</li>
+            <li>Implemented SHA-256 cryptographic integrity verification and database-versus-blockchain comparison.</li>
+            <li>Integrated Ganache and Ethers.js blockchain anchoring with Flask backend evidence records.</li>
+            <li>Executed end-to-end synthetic blockchain integration testing.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">G.</span> Security Implementation</h2>
+          <p>
+            Enforces JWT role-based access control across 5 operational roles, blocks direct static file serving of
+            uploaded exhibits (`403`), prevents silent evidence overwrites, and pairs database SHA-256 baselines with
+            immutable on-chain hashes and Ed25519 signatures.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">H.</span> Testing &amp; Results</h2>
+          <p>
+            Conducted a controlled synthetic forensic evidence test (<strong>Test Case: SYNTH-BC-TEST-2026-001</strong> —
+            synthetic validation only, not a real criminal investigation):
+          </p>
+          <ul class="detail-bullets">
+            <li>Successfully anchored synthetic evidence and associated report records on the local Ganache blockchain.</li>
+            <li>Generated and verified the original evidence SHA-256 hash against the on-chain record.</li>
+            <li>Modified evidence copy was rejected during integrity verification (<em>Hash Mismatch Detected</em>).</li>
+            <li>Evidence overwrite protection was verified.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">I.</span> Challenges &amp; Solutions</h2>
+          <p>
+            <strong>Challenge:</strong> Ensuring custody transfers and report updates cannot silently alter original
+            evidence baselines across multiple agencies.<br>
+            <strong>Solution:</strong> Implemented dual-authorization custody handshakes, immutable intake SHA-256
+            baselines, and on-chain anchoring so any byte-level tampering triggers an immediate verification mismatch.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">J.</span> Project Status</h2>
+          <p><strong>Completed (Local Environment).</strong> Working blockchain integration and end-to-end evidence integrity verification validated against local Ganache and PostgreSQL.</p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">K.</span> Source Code</h2>
+          <div class="work-actions">
+            <a href="https://github.com/nadeeen7/Ciphora" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary">View GitHub Repository ↗</a>
+            <a href="projects.html" class="btn btn-secondary">All Projects</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="profile.jpg?v=3" alt="Nadeen A. N.">
+        <span>&copy; <span id="current-year">2026</span> Nadeen A. N. | Kochi, Kerala, India</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:nadeen0x@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

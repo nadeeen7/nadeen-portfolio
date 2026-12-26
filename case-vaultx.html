@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VaultX Case Study | Nadeen A. N.</title>
+  <meta name="description" content="Case study for VaultX — Banking Security & SIEM Platform by Nadeen A. N.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141913'/%3E%3Ctext x='14' y='45' font-family='sans-serif' font-weight='700' font-size='36' fill='%23F2ECE0'%3EN%3C/text%3E%3Ccircle cx='48' cy='41' r='4.5' fill='%239DB082'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Nadeen A. N. Home">Nadeen<span class="wordmark-dot">.</span></a>
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer"
+          class="nav-github-btn nav-github-desktop">GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <a href="projects.html" class="case-breadcrumb">← Back to Projects</a>
+        <span class="eyebrow">Case Study 03 · Banking Security &amp; SIEM</span>
+        <h1 class="page-title">VaultX — Banking Security &amp; SIEM Platform</h1>
+        <p class="page-lead">
+          An integrated banking simulation and SentinelSIEM laboratory demonstrating real-time security event
+          collection, brute-force and impossible-travel detection, IP geolocation analysis, and MITRE ATT&amp;CK
+          mapping.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="case-meta-label">Category</span>
+            <span class="case-meta-val">Banking Security &amp; SIEM</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Status</span>
+            <span class="case-meta-val">Completed · Lab Platform</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Primary Stack</span>
+            <span class="case-meta-val">Flask, React, PostgreSQL</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Repository</span>
+            <a href="https://github.com/nadeeen7/VaultX" target="_blank" rel="noopener noreferrer"
+              class="text-link">github.com/nadeeen7/VaultX ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-body">
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">A.</span> Project Overview</h2>
+          <p>
+            VaultX is a dual-module cybersecurity platform pairing a functional banking web application (`bank/`) with
+            an integrated Security Information and Event Management dashboard (`siem/` / SentinelSIEM). Every
+            authentication and transaction event is logged and analyzed in real time to surface suspicious login
+            behaviour.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">B.</span> Problem Statement</h2>
+          <p>
+            Banking web applications are frequent targets for credential stuffing, brute-force attacks, and account
+            takeover. VaultX explores how application-level telemetry, dual push-and-poll event ingestion, and
+            geolocation correlation can detect anomalous login behaviour as it occurs.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">C.</span> Architecture</h2>
+          <p>
+            VaultX runs two independent full-stack modules—<strong>Bank</strong> (React/Vite + Flask + PostgreSQL) and
+            <strong>SentinelSIEM</strong> (React/Vite + Flask + PostgreSQL). When a user action occurs, the Bank logs
+            the event locally and pushes it to SIEM via `POST /api/events` (with a 10-second `GET /api/security-events`
+            polling fallback), while Socket.IO broadcasts alerts to the SIEM dashboard.
+          </p>
+          <div class="arch-diagram-box">
+            <svg viewBox="0 0 760 210" fill="none" aria-label="VaultX dual-module architecture diagram">
+              <rect x="20" y="30" width="210" height="150" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="125" y="60" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" text-anchor="middle">BANK MODULE</text>
+              <text x="125" y="84" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">React/Vite · Flask · PostgreSQL</text>
+              <text x="125" y="112" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">Google Auth · OTP · JWT</text>
+              <text x="125" y="132" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">Logs Auth &amp; Tx Events</text>
+
+              <path d="M230 82 H320" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="320,78 328,82 320,86" fill="#A4B38A" />
+              <text x="279" y="72" fill="#A4B38A" font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">POST /api/events</text>
+
+              <path d="M328 134 H238" stroke="#8F9F76" stroke-width="1.5" stroke-dasharray="4 3" />
+              <polygon points="238,130 230,134 238,138" fill="#8F9F76" />
+              <text x="279" y="152" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">10s Poll Fallback</text>
+
+              <rect x="328" y="30" width="210" height="150" rx="10" fill="#1C221A" stroke="#A4B38A" />
+              <text x="433" y="60" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" text-anchor="middle">SENTINEL SIEM</text>
+              <text x="433" y="84" fill="#A4B38A" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Flask · PostgreSQL · Rules</text>
+              <text x="433" y="112" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">Brute-Force &amp; Geo-Velocity</text>
+              <text x="433" y="132" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">MITRE ATT&amp;CK Mapping</text>
+
+              <path d="M538 105 H590" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="590,101 598,105 590,109" fill="#A4B38A" />
+
+              <rect x="598" y="45" width="142" height="120" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="669" y="82" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">SIEM Dashboard</text>
+              <text x="669" y="106" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Socket.IO Alerts</text>
+              <text x="669" y="128" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">React + Vite UI</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">D.</span> Key Features</h2>
+          <ul class="detail-bullets">
+            <li><strong>Banking Application:</strong> User authentication, banking workflows, secure session management, and PostgreSQL persistence.</li>
+            <li><strong>Login Threat Detection:</strong> Brute-force login detection, failed authentication tracking, and suspicious login monitoring.</li>
+            <li><strong>IP Intelligence:</strong> IP geolocation analysis, login location monitoring, and impossible-travel detection.</li>
+            <li><strong>Security Monitoring &amp; Auth:</strong> MITRE ATT&amp;CK technique mapping, Google Sign-In, OTP verification, and JWT authentication.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">E.</span> Technology Stack</h2>
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h4>Backend &amp; Database</h4>
+              <div class="work-tags">
+                <span class="badge">Python</span>
+                <span class="badge">Flask</span>
+                <span class="badge">PostgreSQL</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Frontend</h4>
+              <div class="work-tags">
+                <span class="badge">React</span>
+                <span class="badge">Vite</span>
+                <span class="badge">Socket.IO</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Security &amp; Auth</h4>
+              <div class="work-tags">
+                <span class="badge">JWT</span>
+                <span class="badge">Google Auth &amp; OTP</span>
+                <span class="badge">IP Geolocation</span>
+                <span class="badge">MITRE ATT&amp;CK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">F.</span> My Contributions</h2>
+          <ul class="detail-bullets">
+            <li>Developed the banking application and SIEM backend/frontend modules with PostgreSQL integration.</li>
+            <li>Implemented brute-force detection, IP geolocation analysis, and impossible-travel detection logic.</li>
+            <li>Integrated security event push/poll telemetry, MITRE ATT&amp;CK mapping, Google Sign-In, and OTP flows.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">G.</span> Security Implementation</h2>
+          <p>
+            Combines multi-factor authentication (Google Auth + OTP + JWT) with application-layer detection rules that
+            correlate failed login bursts and impossible geographic travel speeds into MITRE ATT&amp;CK-tagged alerts.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">H.</span> Testing &amp; Results</h2>
+          <p>
+            Validated authentication workflows, simulated brute-force login attempts, impossible-travel IP scenarios, and
+            real-time SIEM alert delivery in local development testing.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">I.</span> Challenges &amp; Solutions</h2>
+          <p>
+            <strong>Challenge:</strong> Ensuring security events from the banking app are never lost if the SIEM service
+            is temporarily restarting.<br>
+            <strong>Solution:</strong> Implemented a dual-collection architecture combining immediate background-thread
+            HTTP POST pushes with a 10-second polling fallback against the Bank's PostgreSQL event log.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">J.</span> Project Status</h2>
+          <p><strong>Completed (Local Laboratory Platform).</strong> Developed as a security-focused banking simulation with integrated login-risk monitoring.</p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">K.</span> Source Code</h2>
+          <div class="work-actions">
+            <a href="https://github.com/nadeeen7/VaultX" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary">View GitHub Repository ↗</a>
+            <a href="projects.html" class="btn btn-secondary">All Projects</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="profile.jpg?v=3" alt="Nadeen A. N.">
+        <span>&copy; <span id="current-year">2026</span> Nadeen A. N. | Kochi, Kerala, India</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:nadeen0x@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

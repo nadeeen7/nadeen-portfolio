@@ -1,223 +1,169 @@
 /* ==========================================================================
-   NADEEN A N — PORTFOLIO TELEMETRY & INTERACTIVE LOGIC
+   NADEEN A. N. — MULTI-PAGE PORTFOLIO INTERACTIONS
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initUTCClock();
-  initMobileNav();
-  initSkillsFilter();
+  initHeaderScroll();
+  initMobileMenu();
+  initProjectFilters();
   initModals();
+  initCopyEmail();
   initContactForm();
-  initScrollSpy();
+  initDynamicYear();
 });
 
-/* --------------------------------------------------------------------------
-   1. Live UTC Clock
-   -------------------------------------------------------------------------- */
-function initUTCClock() {
-  const clockEl = document.getElementById('utc-clock');
-  if (!clockEl) return;
-
-  function updateClock() {
-    const now = new Date();
-    const hours = String(now.getHours()).padStart(2, '0');
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-    const seconds = String(now.getSeconds()).padStart(2, '0');
-    clockEl.innerHTML = `<i class="fa-regular fa-clock"></i> ${hours}:${minutes}:${seconds}`;
-  }
-
-  updateClock();
-  setInterval(updateClock, 1000);
+function initHeaderScroll() {
+  const header = document.getElementById('site-header') || document.querySelector('.site-header');
+  if (!header) return;
+  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 12);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 }
 
 /* --------------------------------------------------------------------------
-   2. Mobile Navigation Toggle
+   1. Accessible Mobile Navigation Menu
    -------------------------------------------------------------------------- */
-function initMobileNav() {
+function initMobileMenu() {
   const toggleBtn = document.getElementById('nav-toggle');
-  const navLinks = document.getElementById('nav-links');
+  const navMenu = document.getElementById('nav-menu');
+  if (!toggleBtn || !navMenu) return;
 
-  if (!toggleBtn || !navLinks) return;
+  function setMenuOpen(open) {
+    navMenu.classList.toggle('is-open', open);
+    toggleBtn.setAttribute('aria-expanded', String(open));
+  }
 
   toggleBtn.addEventListener('click', () => {
-    navLinks.classList.toggle('mobile-active');
+    setMenuOpen(!navMenu.classList.contains('is-open'));
   });
 
-  // Close menu on link click
-  document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      navLinks.classList.remove('mobile-active');
-    });
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && navMenu.classList.contains('is-open')) {
+      setMenuOpen(false);
+      toggleBtn.focus();
+    }
   });
 }
 
 /* --------------------------------------------------------------------------
-   3. Interactive Hero Terminal Command Processor
+   2. Project Category Filters (projects.html)
    -------------------------------------------------------------------------- */
-const termCommands = {
-  whoami: `Nadeen A N — BCA Graduate (2026) open to internships and entry-level roles in Cybersecurity, VAPT, Web App Security, and Cloud Security based in Kochi, Kerala.`,
-  skills: `Defensive Sec: SIEM, Incident Response | Offensive Sec: VAPT, Web App Security | Infrastructure: Linux, Networking, Python`,
-  projects: `[01] VaultX (Secure Banking & SIEM) | [02] Forensic Security (In Progress) | [03] LearnLens (AI Attention) | [04] BloodLink | [05] Virtual Treasure Hunt`,
-  contact: `Email: nadeen0x@gmail.com | LinkedIn: linkedin.com/in/nadeen07 | GitHub: github.com/nadeeen7`,
-  clear: ''
-};
-
-window.runTermCmd = function (cmdKey) {
-  const outputEl = document.getElementById('terminal-output');
-  const cursorLine = document.getElementById('terminal-cursor-line');
-  if (!outputEl) return;
-
-  if (cmdKey === 'clear') {
-    outputEl.innerHTML = `
-      <div class="terminal-line">
-        <span class="t-prompt">▶</span> <span class="t-cmd">whoami</span>
-      </div>
-      <div class="terminal-res text-green font-bold">Nadeen A N</div>
-      
-      <div class="terminal-line mt-3">
-        <span class="t-prompt">▶</span> <span class="t-cmd">cat role.txt</span>
-      </div>
-      <div class="terminal-res text-light-gray font-mono">
-        BCA Graduate (2026) | Al-Ameen College / MG University<br>
-        Focus: Cybersecurity, VAPT, Web Security,<br>
-        SOC / Blue Team & Cloud Security
-      </div>
-
-      <div class="terminal-line mt-3">
-        <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
-      </div>
-      <div class="terminal-res font-mono">
-        <span class="text-green font-bold">VaultX/</span> &nbsp;&nbsp;<span class="text-green font-bold">ForensicSecurity/</span> &nbsp;&nbsp;<span class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span class="text-green font-bold">VirtualTreasureHunt/</span>
-      </div>
-
-      <div class="terminal-line mt-3">
-        <span class="t-prompt">▶</span> <span class="t-cmd">cat stats.json</span>
-      </div>
-      <div class="terminal-res font-mono">
-        <span class="t-brace">{</span><br>
-        &nbsp;&nbsp;<span class="t-key">projects:</span> <span class="t-val-green">"5"</span>,<br>
-        &nbsp;&nbsp;<span class="t-key">cybersecurity_projects:</span> <span class="t-val-green">"2"</span>,<br>
-        &nbsp;&nbsp;<span class="t-key">education:</span> <span class="t-val-green">"BCA '26 (6.28 CGPA)"</span>,<br>
-        &nbsp;&nbsp;<span class="t-key">location:</span> <span class="t-val-green">"Kochi, Kerala, IN"</span><br>
-        <span class="t-brace">}</span>
-      </div>
-
-      <div class="terminal-line mt-3" id="terminal-cursor-line">
-        <span class="t-prompt">▶</span> <span class="t-cmd">./run_monitoring.sh</span><span class="t-cursor">_</span>
-      </div>
-    `;
-    return;
-  }
-
-  const responseText = termCommands[cmdKey] || `Command not recognized: ${cmdKey}`;
-
-  // Create output block
-  const lineDiv = document.createElement('div');
-  lineDiv.className = 'terminal-line mt-2';
-  lineDiv.innerHTML = `<span class="t-prompt">▶</span> <span class="t-cmd">${cmdKey}</span>`;
-
-  const resDiv = document.createElement('div');
-  resDiv.className = 'terminal-res text-green';
-  resDiv.innerText = responseText;
-
-  if (cursorLine) {
-    outputEl.insertBefore(lineDiv, cursorLine);
-    outputEl.insertBefore(resDiv, cursorLine);
-  } else {
-    outputEl.appendChild(lineDiv);
-    outputEl.appendChild(resDiv);
-  }
-
-  outputEl.scrollTop = outputEl.scrollHeight;
-};
-
-/* --------------------------------------------------------------------------
-   4. Security Audit Skills Filter Matrix
-   -------------------------------------------------------------------------- */
-function initSkillsFilter() {
+function initProjectFilters() {
   const filterBtns = document.querySelectorAll('.filter-btn');
-  const skillCards = document.querySelectorAll('.skill-card');
-
-  if (!filterBtns.length) return;
+  const cards = document.querySelectorAll('.work-card[data-category]');
+  if (!filterBtns.length || !cards.length) return;
 
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      // Remove active class from all
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      const filterVal = btn.getAttribute('data-filter');
-
-      skillCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filterVal === 'all' || category === filterVal) {
-          card.style.display = 'block';
-          card.style.opacity = '1';
-        } else {
-          card.style.display = 'none';
-        }
+      const category = btn.getAttribute('data-filter');
+      cards.forEach(card => {
+        const match = category === 'all' || card.getAttribute('data-category') === category;
+        card.classList.toggle('is-hidden', !match);
       });
     });
   });
 }
 
 /* --------------------------------------------------------------------------
-   5. Case File Deep Dive Modals
+   3. Accessible Case Study & Certificate Modals
    -------------------------------------------------------------------------- */
 function initModals() {
-  const modalTriggers = document.querySelectorAll('.modal-trigger');
-  const modalCloses = document.querySelectorAll('.modal-close');
-  const overlays = document.querySelectorAll('.modal-overlay');
+  const triggers = document.querySelectorAll('.modal-trigger');
+  const backdrops = document.querySelectorAll('.modal-backdrop');
+  if (!triggers.length || !backdrops.length) return;
 
-  modalTriggers.forEach(trigger => {
-    trigger.addEventListener('click', () => {
-      const modalId = trigger.getAttribute('data-modal');
-      const targetModal = document.getElementById(modalId);
-      if (targetModal) {
-        targetModal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    });
-  });
+  let lastTrigger = null;
 
-  function closeModal(overlay) {
-    overlay.classList.remove('active');
-    document.body.style.overflow = '';
+  function openModal(modal, triggerEl) {
+    lastTrigger = triggerEl || null;
+    modal.hidden = false;
+    requestAnimationFrame(() => modal.classList.add('is-open'));
+    document.body.style.overflow = 'hidden';
+
+    const closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
   }
 
-  modalCloses.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const overlay = btn.closest('.modal-overlay');
-      if (overlay) closeModal(overlay);
+  function closeModal(modal) {
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      modal.hidden = true;
+    }, 200);
+    if (lastTrigger) {
+      lastTrigger.focus();
+      lastTrigger = null;
+    }
+  }
+
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const modal = document.getElementById(trigger.getAttribute('data-modal'));
+      if (modal) openModal(modal, trigger);
     });
   });
 
-  overlays.forEach(overlay => {
-    overlay.addEventListener('click', (e) => {
-      if (e.target === overlay) {
-        closeModal(overlay);
-      }
+  backdrops.forEach(backdrop => {
+    const closeBtn = backdrop.querySelector('.modal-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => closeModal(backdrop));
+    }
+    backdrop.addEventListener('click', e => {
+      if (e.target === backdrop) closeModal(backdrop);
     });
   });
 
-  document.addEventListener('keydown', (e) => {
+  document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
-      overlays.forEach(overlay => closeModal(overlay));
+      backdrops.forEach(backdrop => {
+        if (backdrop.classList.contains('is-open')) closeModal(backdrop);
+      });
     }
   });
 }
 
 /* --------------------------------------------------------------------------
-   6. Contact Dispatch Form Simulator
+   4. Copy Email Action (contact.html)
+   -------------------------------------------------------------------------- */
+function initCopyEmail() {
+  const copyBtn = document.getElementById('copy-email-btn');
+  if (!copyBtn) return;
+
+  copyBtn.addEventListener('click', async () => {
+    const email = copyBtn.getAttribute('data-email') || 'nadeen0x@gmail.com';
+    try {
+      await navigator.clipboard.writeText(email);
+      copyBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Copied';
+      setTimeout(() => {
+        copyBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy';
+      }, 2200);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+}
+
+/* --------------------------------------------------------------------------
+   5. Contact Form Validation & Mailto Handoff (contact.html)
    -------------------------------------------------------------------------- */
 function initContactForm() {
   const form = document.getElementById('contact-form');
-  const toast = document.getElementById('form-toast');
-  const toastText = document.getElementById('toast-text');
+  const statusEl = document.getElementById('form-status');
+  if (!form || !statusEl) return;
 
-  if (!form) return;
+  function showStatus(message, type) {
+    statusEl.textContent = message;
+    statusEl.className = `form-status is-visible ${type === 'error' ? 'is-error' : 'is-info'}`;
+  }
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', e => {
     e.preventDefault();
 
     const name = document.getElementById('form-name').value.trim();
@@ -225,57 +171,26 @@ function initContactForm() {
     const message = document.getElementById('form-message').value.trim();
 
     if (!name || !email || !message) {
-      alert('Please complete all required fields (*)');
+      showStatus('Please complete your name, email address, and message.', 'error');
       return;
     }
 
-    // Feedback Toast Simulation & Mailto trigger
-    if (toast && toastText) {
-      toastText.innerText = `Dispatch initialized! Thank you ${name}. Opening mail client for nadeen0x@gmail.com...`;
-      toast.classList.remove('hidden');
-
-      // Open mailto link with prefilled parameters
-      setTimeout(() => {
-        window.location.href = `mailto:nadeen0x@gmail.com?subject=Contact%20from%20${encodeURIComponent(name)}&body=${encodeURIComponent(message)}`;
-      }, 800);
-
-      form.reset();
-
-      setTimeout(() => {
-        toast.classList.add('hidden');
-      }, 6000);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showStatus('Please enter a valid email address.', 'error');
+      return;
     }
+
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+    const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+    showStatus('Opening your default email client to send this message to nadeen0x@gmail.com.', 'info');
+    window.location.href = `mailto:nadeen0x@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 
 /* --------------------------------------------------------------------------
-   7. Scroll Spy Navigation Highlight
+   6. Dynamic Footer Year
    -------------------------------------------------------------------------- */
-function initScrollSpy() {
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-link');
-
-  window.addEventListener('scroll', () => {
-    let current = '';
-    const scrollPosition = window.scrollY + 200;
-
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop;
-      const sectionHeight = section.offsetHeight;
-      if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-        current = section.getAttribute('id');
-      }
-    });
-
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      if (link.getAttribute('href') === `#${current}`) {
-        link.classList.add('active');
-      }
-    });
-  });
+function initDynamicYear() {
+  const yearEl = document.getElementById('current-year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 }
-
-/* --------------------------------------------------------------------------
-   8. (Removed Resume Metadata Action Button)
-   -------------------------------------------------------------------------- */

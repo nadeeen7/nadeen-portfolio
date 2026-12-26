@@ -4,1117 +4,370 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nadeen A N | Cybersecurity Portfolio</title>
+  <title>Nadeen A. N. | Cybersecurity Intern &amp; Web Security</title>
   <meta name="description"
-    content="Official portfolio of Nadeen A N, a BCA student specializing in Cybersecurity, Defensive Security, VAPT, Threat Detection, and Networking based in Kochi, Kerala.">
-  <meta name="keywords"
-    content="Nadeen A N, Cybersecurity, Security Analyst, Blue Team, Red Team, VAPT, SIEM, Incident Response, Log Analysis, Threat Detection, VaultX, BCA, Kochi, Kerala, Python, Networking">
-  <meta name="author" content="Nadeen A N">
-
-  <!-- Google Fonts -->
+    content="Portfolio of Nadeen A. N., Cybersecurity Intern at SKIAJO Cyber Intelligence based in Kochi, Kerala, specializing in VAPT, Web Application Security, API Security, and Digital Forensics.">
+  <meta name="author" content="Nadeen A. N.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141913'/%3E%3Ctext x='14' y='45' font-family='sans-serif' font-weight='700' font-size='36' fill='%23F2ECE0'%3EN%3C/text%3E%3Ccircle cx='48' cy='41' r='4.5' fill='%239DB082'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet">
-
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <!-- Background Cyber Grid, Scanline & Defensive Telemetry Overlay FX -->
-  <div class="cyber-grid-bg"></div>
-  <div class="cyber-scanlines"></div>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- Telemetry Diagnostic Top Bar -->
-  <header class="telemetry-bar">
-    <div class="telemetry-container">
-      <div class="telemetry-left">
-        <span class="telemetry-item"><i class="fa-solid fa-location-dot text-green"></i> KOCHI, KERALA [IN]</span>
-        <span class="telemetry-divider">|</span>
-        <span class="telemetry-item status-pulse"><span class="pulse-dot"></span> OPEN TO CYBERSECURITY ROLES</span>
-      </div>
-      <div class="telemetry-right">
-        <span class="telemetry-item" id="utc-clock"><i class="fa-regular fa-clock"></i> 00:00:00</span>
-        <span class="telemetry-divider">|</span>
-        <span class="telemetry-item text-green"><i class="fa-solid fa-shield-halved"></i> NADEEN_SEC_CONSOLE</span>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="wordmark" aria-label="Nadeen A. N. Home">
+        Nadeen<span class="wordmark-dot">.</span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer"
+          class="nav-github-btn nav-github-desktop">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Primary Navigation Bar -->
-  <nav class="main-nav">
-    <div class="nav-container">
-      <a href="#hero" class="nav-brand">
-        <span class="brand-bracket">[</span><span class="brand-name">NADEEN A N</span><span
-          class="brand-bracket">]</span>
-        <span class="brand-role">// CYBERSEC</span>
-      </a>
+  <main id="main-content">
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
-        <i class="fa-solid fa-bars"></i>
-      </button>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <span class="hero-eyebrow">Cybersecurity Professional</span>
+          <h1 class="hero-name">Nadeen A. N.</h1>
+          <p class="hero-specialization">Web &amp; API Security</p>
+          <p class="hero-supporting">Vulnerability Assessment &amp; Penetration Testing</p>
+          <p class="hero-bio">
+            I'm a cybersecurity intern at <strong>SKIAJO Cyber Intelligence</strong>, based in Kochi, Kerala. I focus
+            on manual security testing and understanding how web applications and APIs behave beyond their intended use.
+          </p>
 
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about" class="nav-link"><span class="nav-num">01.</span> ABOUT</a></li>
-        <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span> SKILLS</a></li>
-        <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span> PROJECTS</a></li>
-        <li><a href="#education" class="nav-link"><span class="nav-num">04.</span> EDUCATION</a></li>
-        <li><a href="#certifications" class="nav-link"><span class="nav-num">05.</span> CERTIFICATIONS</a></li>
-        <li><a href="#contact" class="nav-link"><span class="nav-num">06.</span> CONTACT</a></li>
-      </ul>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+            <a href="Nadeen_AN_CV.pdf" class="btn btn-secondary" download>
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
 
-      <!-- Prominent Glowing HIRE ME Email Action -->
-      <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="btn btn-hire-me nav-cta"
-        target="_blank" rel="noopener noreferrer">
-        <i class="fa-solid fa-envelope-open-text"></i> CONTACT ME
-      </a>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section id="hero" class="hero-section">
-    <div class="section-container hero-grid">
-      <!-- Left Hero Content -->
-      <div class="hero-content">
-        <div class="hero-status-pill font-mono">
-          <span class="pulse-dot"></span> OPEN TO CYBERSECURITY OPPORTUNITIES
+          <div class="hero-socials" aria-label="Social Links">
+            <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer" class="hero-social-link"
+              aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer"
+              class="hero-social-link" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect width="4" height="12" x="2" y="9" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="mailto:nadeen0x@gmail.com?subject=Inquiry%20-%20Nadeen%20A.%20N." class="hero-social-link"
+              aria-label="Send Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
         </div>
 
-        <h1 class="hero-title">
-          <span class="hero-surname">NADEEN</span>
-          <span class="hero-name text-green">A N</span>
-        </h1>
-
-        <div class="hero-role-line font-mono">
-          <span class="role-lbl">focus:</span> <span class="role-val text-white">Cybersecurity | VAPT | Web Security |
-            SOC / Blue Team | Cloud Security</span><span class="t-cursor">_</span>
+        <div class="hero-portrait-wrap">
+          <div class="portrait-card">
+            <img src="profile.jpg?v=3" alt="Portrait of Nadeen A. N., Cybersecurity Intern" class="portrait-img"
+              width="460" height="460">
+          </div>
+          <p class="portrait-signature">Every assumption deserves a test.</p>
         </div>
+      </div>
+    </section>
 
-        <p class="hero-bio-short">
-          BCA graduate and cybersecurity fresher seeking entry-level opportunities across offensive and defensive
-          security, with hands-on projects, labs, and practical security learning.
+    <!-- 2. Selected Work -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Selected Work</span>
+        <h2 class="section-title">Security, applied.</h2>
+        <p class="section-subtitle">
+          Recent projects span API security automation, tamper-evident digital forensics, and SIEM threat monitoring.
         </p>
 
-        <!-- Metrics Row -->
-        <div class="hero-badges-row">
-          <span class="ref-badge badge-green font-mono">● BCA GRADUATE (2026)</span>
-          <span class="ref-badge badge-amber font-mono">● CYBERSECURITY PROJECTS: 2</span>
+        <div class="projects-grid-2col">
+          <article class="work-card">
+            <div class="work-header-row">
+              <span class="work-index">01 | API Security &amp; VAPT</span>
+              <span class="status-pill">Developed</span>
+            </div>
+            <h3 class="work-title">MARMA — API Security Testing Framework</h3>
+            <p class="work-desc">
+              Local-first API VAPT framework combining FastAPI, React/TypeScript, and 23 deterministic OWASP API Top 10
+              (2023) scan plugins with OpenAPI/Swagger analysis, BOLA/JWT testing, attack-chain graphs, and local Ollama AI.
+            </p>
+            <div class="work-tags">
+              <span class="badge">Python / FastAPI</span>
+              <span class="badge">React &amp; TS</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">Ollama</span>
+            </div>
+            <div class="work-footer">
+              <div class="work-actions">
+                <a href="case-marma.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/nadeeen7/marma" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">View GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-header-row">
+              <span class="work-index">02 | Digital Forensics &amp; Blockchain</span>
+              <span class="status-pill">Completed · Verified</span>
+            </div>
+            <h3 class="work-title">CIPHORA — Digital Forensics &amp; Evidence Management</h3>
+            <p class="work-desc">
+              Multi-role digital forensic platform with SHA-256 intake hashing, dual-authorization custody handshakes,
+              5 role-based dashboards, and Ethereum-compatible blockchain anchoring via Ganache and Ethers.js.
+            </p>
+            <div class="work-tags">
+              <span class="badge">Python / Flask</span>
+              <span class="badge">React &amp; TS</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">Ganache &amp; Ethers.js</span>
+            </div>
+            <div class="work-footer">
+              <div class="work-actions">
+                <a href="case-ciphora.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/nadeeen7/Ciphora" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">View GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-header-row">
+              <span class="work-index">03 | Banking Security &amp; SIEM</span>
+              <span class="status-pill">Completed · Lab</span>
+            </div>
+            <h3 class="work-title">VaultX — Banking Security &amp; SIEM Platform</h3>
+            <p class="work-desc">
+              Dual-module banking simulation and SentinelSIEM platform detecting brute-force logins, impossible travel
+              via IP geolocation, and MITRE ATT&amp;CK mapped events with Google Auth, OTP, and JWT.
+            </p>
+            <div class="work-tags">
+              <span class="badge">Python / Flask</span>
+              <span class="badge">React / Vite</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">MITRE ATT&amp;CK</span>
+            </div>
+            <div class="work-footer">
+              <div class="work-actions">
+                <a href="case-vaultx.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/nadeeen7/VaultX" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">View GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-header-row">
+              <span class="work-index">04 | Security Assessment &amp; Automation</span>
+              <span class="status-pill">Completed · 121 Tests</span>
+            </div>
+            <h3 class="work-title">PATROLMAN — Windows Security Assessment Platform</h3>
+            <p class="work-desc">
+              Windows-based security assessment platform integrating Nmap, WhatWeb, and OWASP ZAP into structured
+              assessment profiles through a centralized Flask and React 19 dashboard.
+            </p>
+            <div class="work-tags">
+              <span class="badge">Python / Flask</span>
+              <span class="badge">React 19</span>
+              <span class="badge">Nmap &amp; WhatWeb</span>
+              <span class="badge">OWASP ZAP</span>
+            </div>
+            <div class="work-footer">
+              <div class="work-actions">
+                <a href="case-patrolman.html" class="btn btn-primary btn-sm">View Case Study</a>
+                <a href="https://github.com/nadeeen7/patrolman" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">View GitHub</a>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <div class="hero-actions">
-          <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="btn btn-solid-green"
-            target="_blank" rel="noopener noreferrer">
-            <i class="fa-solid fa-envelope"></i> GET IN TOUCH
-          </a>
-          <a href="#projects" class="btn btn-outline-box">
-            <i class="fa-solid fa-folder-open"></i> VIEW PROJECTS
-          </a>
-          <a href="Nadeen_AN_CV.pdf" id="download-cv-btn" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
-            <i class="fa-solid fa-file-arrow-down"></i> VIEW RESUME
-          </a>
+        <div class="section-cta-row">
+          <a href="projects.html" class="btn btn-secondary">See all 5 projects</a>
         </div>
       </div>
+    </section>
 
-      <!-- Right Interactive Cyber Terminal Widget -->
-      <div class="hero-terminal">
-        <div class="terminal-header">
-          <div class="terminal-buttons">
-            <span class="btn-dot dot-red"></span>
-            <span class="btn-dot dot-yellow"></span>
-            <span class="btn-dot dot-green"></span>
-          </div>
-          <div class="terminal-title font-mono">terminal@nadeen ~ bash</div>
-        </div>
-        <div class="terminal-body" id="terminal-output">
-          <div class="terminal-line">
-            <span class="t-prompt">▶</span> <span class="t-cmd">whoami</span>
-          </div>
-          <div class="terminal-res text-green font-bold">Nadeen A N</div>
-
-          <div class="terminal-line mt-3">
-            <span class="t-prompt">▶</span> <span class="t-cmd">cat role.txt</span>
-          </div>
-          <div class="terminal-res text-light-gray font-mono">
-            BCA Graduate (2026) | Al-Ameen College / MG University<br>
-            Focus: Cybersecurity, VAPT, Web Security,<br>
-            SOC / Blue Team &amp; Cloud Security
-          </div>
-
-          <div class="terminal-line mt-3">
-            <span class="t-prompt">▶</span> <span class="t-cmd">ls -la projects/</span>
-          </div>
-          <div class="terminal-res font-mono">
-            <span class="text-green font-bold">VaultX/</span> &nbsp;&nbsp;<span
-              class="text-green font-bold">ForensicSecurity/</span> &nbsp;&nbsp;<span
-              class="text-green font-bold">LearnLens/</span> &nbsp;&nbsp;<span
-              class="text-green font-bold">BloodLink/</span> &nbsp;&nbsp;<span
-              class="text-green font-bold">VirtualTreasureHunt/</span>
-          </div>
-
-          <div class="terminal-line mt-3">
-            <span class="t-prompt">▶</span> <span class="t-cmd">cat stats.json</span>
-          </div>
-          <div class="terminal-res font-mono">
-            <span class="t-brace">{</span><br>
-            &nbsp;&nbsp;<span class="t-key">"projects":</span> <span class="t-val-green">"5"</span>,<br>
-            &nbsp;&nbsp;<span class="t-key">"cybersecurity_projects":</span> <span class="t-val-green">"2"</span>,<br>
-            &nbsp;&nbsp;<span class="t-key">"education":</span> <span class="t-val-green">"BCA '26 (6.28 CGPA)"</span>,<br>
-            &nbsp;&nbsp;<span class="t-key">"location":</span> <span class="t-val-green">"Kochi, Kerala, IN"</span><br>
-            <span class="t-brace">}</span>
-          </div>
-
-          <div class="terminal-line mt-3" id="terminal-cursor-line">
-            <span class="t-prompt">▶</span> <span class="t-cmd">./run_monitoring.sh</span><span
-              class="t-cursor">_</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="section-padding bg-console-navy">
-    <div class="section-container">
-      <div class="about-section-tag-row">
-        <span class="section-tag">// 01 . ABOUT ME</span>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <div class="about-grid">
-        <!-- Left Column Narrative -->
-        <div class="about-narrative">
-          <h2 class="about-main-headline">
-            CYBERSECURITY <span class="text-green">ENTHUSIAST.</span><br>
-            BCA <span class="text-green">GRADUATE.</span>
-          </h2>
-
-          <p class="about-p">
-            I'm a BCA graduate building hands-on cybersecurity skills across offensive and defensive security. I explore
-            how vulnerabilities are discovered, how attacks work, and how security teams detect and respond to threats.
+    <!-- 3. Experience & Credentials Split -->
+    <section class="section">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">Experience &amp; Education</span>
+          <h2 class="section-title">Hands-on security across the testing lifecycle.</h2>
+          <p class="section-subtitle" style="margin-bottom: 20px;">
+            Practical work includes manual black-box web application testing, REST API assessment, JWT and CORS
+            analysis, and network reconnaissance.
           </p>
+          <a href="experience.html" class="text-link">Read full experience &amp; credentials</a>
+        </div>
 
-          <!-- Reference Callout Quote Box -->
-          <div class="about-quote-box">
-            <em>"Attack. Analyze. Detect. Defend."</em>
+        <div class="timeline-list">
+          <div class="timeline-row">
+            <span class="timeline-date">Nov 2026 — Present</span>
+            <div>
+              <div class="timeline-role">Cybersecurity Intern — VAPT &amp; Web Application Security</div>
+              <div class="timeline-org">SKIAJO Cyber Intelligence · Remote (Kochi, Kerala)</div>
+            </div>
           </div>
 
-          <p class="about-p">
-            My coursework and personal projects focus on practical cybersecurity learning through hands-on labs,
-            certifications, and security projects. I'm actively building skills in VAPT, web application security,
-            SOC/Blue Team operations, to develop a well-rounded foundation for my cybersecurity career.
+          <div class="timeline-row">
+            <span class="timeline-date">June 2026</span>
+            <div>
+              <div class="timeline-role">Certified Cyber Security Analyst (C3SA)</div>
+              <div class="timeline-org">Cyberwarfare Labs · ID: C3SA-6ac49c85058903f534f2afdd</div>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <span class="timeline-date">2023 — 2026</span>
+            <div>
+              <div class="timeline-role">Bachelor of Computer Applications (BCA)</div>
+              <div class="timeline-org">Al-Ameen College, Edathala · CGPA: 6.28</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Two-Column Feature Band -->
+    <section class="section">
+      <div class="container feature-grid-2col">
+        <article class="feature-card">
+          <span class="eyebrow">Technical Focus</span>
+          <h3>Practical, evidence-led testing.</h3>
+          <div class="work-tags">
+            <span class="badge">OWASP Top 10</span>
+            <span class="badge">Web &amp; API VAPT</span>
+            <span class="badge">BOLA &amp; JWT</span>
+            <span class="badge">CORS &amp; Headers</span>
+            <span class="badge">Burp Suite</span>
+            <span class="badge">Nmap</span>
+            <span class="badge">Subfinder</span>
+            <span class="badge">Python 3</span>
+            <span class="badge">MITRE ATT&amp;CK</span>
+          </div>
+          <div style="margin-top: auto; padding-top: 8px;">
+            <a href="skills.html" class="text-link">Explore all skills &amp; tools</a>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <span class="eyebrow">About &amp; Direction</span>
+          <h3>Learn with curiosity. Act with precision.</h3>
+          <p>
+            Building full-stack security tools in Python, Flask, React, and PostgreSQL while advancing in VAPT, Web
+            &amp; API Security, and Manual Penetration Testing.
           </p>
-
-          <!-- Focus Areas -->
-          <div style="margin-top: 20px; margin-bottom: 25px;">
-            <h4 class="text-green font-mono" style="margin-bottom: 15px; font-size: 0.9rem;">FOCUS AREAS</h4>
-            <div class="skill-tags">
-              <span class="tag">VAPT</span>
-              <span class="tag">WEB APPLICATION SECURITY</span>
-              <span class="tag">SOC / BLUE TEAM</span>
-              <span class="tag">THREAT DETECTION</span>
-              <span class="tag">NETWORK SECURITY</span>
-              <span class="tag">CLOUD SECURITY</span>
-            </div>
+          <div style="margin-top: auto; padding-top: 8px;">
+            <a href="about.html" class="text-link">Read about my background</a>
           </div>
-
-          <!-- Bottom Quick Stats Row -->
-          <div class="about-stats-grid">
-            <div class="about-stat-item">
-              <span class="stat-lbl text-green">LOCATION</span>
-              <span class="stat-val text-white">Kochi, Kerala, India</span>
-            </div>
-            <div class="about-stat-item">
-              <span class="stat-lbl text-green">EMAIL</span>
-              <a href="mailto:nadeen0x@gmail.com" class="stat-val text-white">nadeen0x@gmail.com</a>
-            </div>
-            <div class="about-stat-item">
-              <span class="stat-lbl text-green">ACADEMIC</span>
-              <span class="stat-val text-white">BCA '26 (MG University)</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column Photo Container -->
-        <div class="about-photo-wrapper">
-          <div class="ref-photo-container">
-            <div class="ref-corner top-left-corner"></div>
-            <div class="ref-corner bottom-right-corner"></div>
-
-            <div class="ref-photo-box">
-              <img src="profile.jpg" alt="Nadeen A N" class="ref-profile-img">
-
-              <div class="ref-photo-overlay font-mono">
-                <div class="ref-photo-name text-white">Nadeen A N</div>
-                <div class="ref-photo-sub text-slate">BCA '26 · Cybersecurity Enthusiast</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Security Audit Skills Matrix Section (100% Accurate to User-Provided Skills ONLY) -->
-  <section id="skills" class="section-padding">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-tag">// 02 . SKILLS MATRIX</span>
-        <h2 class="section-title">TECHNICAL SKILLS & PROFICIENCY MATRIX</h2>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <!-- Skills Category Filter Controls -->
-      <div class="skills-filter-bar">
-        <button class="filter-btn active" data-filter="all">ALL SKILLS</button>
-        <button class="filter-btn" data-filter="defensive">DEFENSIVE SECURITY</button>
-        <button class="filter-btn" data-filter="offensive">OFFENSIVE SECURITY</button>
-        <button class="filter-btn" data-filter="infrastructure">SECURITY & INFRASTRUCTURE</button>
-      </div>
-
-      <!-- Skills Grid (Defensive Security & Systems Core) -->
-      <div class="skills-grid" id="skills-grid">
-
-        <!-- Defensive Security -->
-        <div class="skill-card" data-category="defensive">
-          <div class="skill-head">
-            <div class="skill-icon-box text-green"><i class="fa-solid fa-shield-halved"></i></div>
-            <span class="skill-status badge-emerald">PRACTICAL</span>
-          </div>
-          <h3 class="skill-title">Defensive Security</h3>
-          <p class="skill-desc">Hands-on experience with security monitoring, event correlation, and incident response.
+    <!-- 5. Get In Touch CTA Banner -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-banner">
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Have a security role or collaboration in mind?</h2>
+          <p>
+            Open to entry-level cybersecurity positions, internships, remote roles, and international opportunities in
+            VAPT, Web &amp; API Security, and Security Analysis.
           </p>
-          <div class="skill-tags">
-            <span class="tag">SIEM & Security Monitoring</span>
-            <span class="tag">Log Analysis</span>
-            <span class="tag">Threat Detection</span>
-            <span class="tag">Incident Response Fundamentals</span>
-            <span class="tag">MITRE ATT&CK</span>
-            <span class="tag">Microsoft Defender XDR</span>
-            <span class="tag">Microsoft Defender for Cloud</span>
-            <span class="tag">Network Security</span>
-          </div>
-        </div>
-
-        <!-- Offensive Security -->
-        <div class="skill-card" data-category="offensive">
-          <div class="skill-head">
-            <div class="skill-icon-box text-violet"><i class="fa-solid fa-user-ninja"></i></div>
-            <span class="skill-status badge-violet">FUNDAMENTALS</span>
-          </div>
-          <h3 class="skill-title">Offensive Security</h3>
-          <p class="skill-desc">Learning attacker methodologies, vulnerability discovery, and web application security
-            testing.</p>
-          <div class="skill-tags">
-            <span class="tag">VAPT Fundamentals</span>
-            <span class="tag">Web Application Security</span>
-            <span class="tag">OWASP Top 10</span>
-            <span class="tag">Burp Suite</span>
-            <span class="tag">Nmap</span>
-            <span class="tag">Vulnerability Assessment</span>
-            <span class="tag">Reconnaissance</span>
-            <span class="tag">Security Testing</span>
-          </div>
-        </div>
-
-        <!-- Security & Infrastructure -->
-        <div class="skill-card" data-category="infrastructure">
-          <div class="skill-head">
-            <div class="skill-icon-box text-amber"><i class="fa-solid fa-server"></i></div>
-            <span class="skill-status badge-amber">LEARNING</span>
-          </div>
-          <h3 class="skill-title">Security & Infrastructure</h3>
-          <p class="skill-desc">Foundational knowledge of operating systems, core networking, and scripting for
-            automation.</p>
-          <div class="skill-tags">
-            <span class="tag">Linux</span>
-            <span class="tag">Networking</span>
-            <span class="tag">Windows</span>
-            <span class="tag">Cloud Security Fundamentals</span>
-            <span class="tag">Python</span>
-            <span class="tag">Git/GitHub</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Verified Case File Projects Section -->
-  <section id="projects" class="section-padding bg-console-navy">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-tag">// 03 . PROJECTS</span>
-        <h2 class="section-title">FEATURED PROJECTS (5)</h2>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <p class="section-intro">
-        Detailed breakdown of academic, web application, SIEM cybersecurity platforms, and hackathon project engagements
-        authored by Nadeen A N.
-      </p>
-
-      <div class="projects-grid">
-
-        <!-- Project 01: VaultX -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-case-id font-mono">CASE_ID: #01-VAULTX</div>
-            <div class="project-type-tag badge-violet">FEATURED / SIEM PLATFORM</div>
-          </div>
-
-          <!-- Generative Vector SVG Graphic -->
-          <div class="project-graphic-box">
-            <svg viewBox="0 0 400 200" class="project-svg">
-              <rect width="400" height="200" fill="#0A0817" />
-              <circle cx="200" cy="95" r="70" stroke="#A855F7" stroke-width="1.5" fill="none" opacity="0.3"
-                stroke-dasharray="4,4" />
-              <circle cx="200" cy="95" r="45" stroke="#A855F7" stroke-width="1.5" fill="none" opacity="0.6" />
-              <path d="M200,45 L245,65 V105 C245,130 200,150 200,150 C200,150 155,130 155,105 V65 Z" fill="none"
-                stroke="#A855F7" stroke-width="2.5" />
-              <line x1="200" y1="95" x2="255" y2="60" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" />
-              <circle cx="230" cy="75" r="4" fill="#FF4655" />
-              <circle cx="170" cy="115" r="3" fill="#00FF66" />
-              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">VAULTX //
-                SECURITY MONITORING</text>
-            </svg>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">VaultX — Secure Banking Platform & SIEM</h3>
-            <p class="project-summary">
-              VaultX is a security-focused banking platform with an integrated SIEM designed to detect and investigate
-              suspicious authentication and security events such as brute-force activity and impossible travel.
-            </p>
-
-            <ul class="project-bullets">
-              <li><i class="fa-solid fa-angle-right text-violet"></i> Custom SIEM detecting brute-force attacks and
-                impossible travel scenarios using IP geolocation.</li>
-              <li><i class="fa-solid fa-angle-right text-violet"></i> Alert acknowledgement workflows and MITRE ATT&CK
-                mapping for security events.</li>
-              <li><i class="fa-solid fa-angle-right text-violet"></i> Built with React, Python Flask, and PostgreSQL for
-                robust architecture.</li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill">React</span>
-              <span class="tech-pill">Python Flask</span>
-              <span class="tech-pill">PostgreSQL</span>
-              <span class="tech-pill">SIEM & SIEM Ops</span>
-            </div>
-
-            <button class="btn btn-outline-violet btn-full modal-trigger" data-modal="modal-vaultx">
-              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 02: Forensic Security -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-case-id font-mono">CASE_ID: #02-FORENSIC</div>
-            <div class="project-type-tag badge-amber">[ IN PROGRESS ]</div>
-          </div>
-
-          <div class="project-graphic-box">
-            <svg viewBox="0 0 400 200" class="project-svg">
-              <rect width="400" height="200" fill="#110900" />
-              <circle cx="200" cy="100" r="45" stroke="#F59E0B" stroke-width="1" fill="none" stroke-dasharray="4,4" />
-              <circle cx="200" cy="100" r="35" stroke="#F59E0B" stroke-width="2" fill="none" />
-              <path d="M190,90 L210,110 M210,90 L190,110" stroke="#F59E0B" stroke-width="2" />
-              <text x="200" y="170" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">FORENSIC SECURITY // IN PROGRESS</text>
-            </svg>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">Forensic Security — Blockchain Evidence Management Platform</h3>
-            <p class="project-summary">
-              A cybersecurity-focused platform for managing forensic evidence and maintaining traceability, evidence integrity, and chain-of-custody workflows.
-            </p>
-
-            <ul class="project-bullets">
-              <li><i class="fa-solid fa-angle-right text-amber"></i> <em>Currently building and exploring blockchain-based evidence integrity and forensic workflow management.</em></li>
-              <li><i class="fa-solid fa-angle-right text-amber"></i> Focusing on immutable blockchain evidence records for verifiable chain of custody.</li>
-              <li><i class="fa-solid fa-angle-right text-amber"></i> Implementing strict authentication, role-based access, and audit logging.</li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill">Python Flask</span>
-              <span class="tech-pill">React</span>
-              <span class="tech-pill">Web3.py</span>
-              <span class="tech-pill">Solidity</span>
-            </div>
-
-            <button class="btn btn-outline-amber btn-full modal-trigger" data-modal="modal-forensic">
-              <i class="fa-solid fa-eye"></i> VIEW PROJECT
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 03: LearnLens -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-case-id font-mono">CASE_ID: #02-LEARNLENS</div>
-            <div class="project-type-tag badge-cyan">ACADEMIC PROJECT</div>
-          </div>
-
-          <!-- Generative Vector SVG Graphic -->
-          <div class="project-graphic-box">
-            <svg viewBox="0 0 400 200" class="project-svg">
-              <rect width="400" height="200" fill="#0B132B" />
-              <circle cx="200" cy="100" r="60" stroke="#00FF66" stroke-width="2" fill="none" stroke-dasharray="4,4" />
-              <circle cx="200" cy="100" r="40" stroke="#00E676" stroke-width="1.5" fill="none" />
-              <line x1="140" y1="100" x2="260" y2="100" stroke="#00FF66" stroke-width="1" />
-              <line x1="200" y1="40" x2="200" y2="160" stroke="#00FF66" stroke-width="1" />
-              <rect x="175" y="85" width="50" height="30" fill="none" stroke="#FFB800" stroke-width="1.5" />
-              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">LEARNLENS
-                // AI ATTENTION DETECTOR</text>
-            </svg>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">LearnLens — AI Classroom Attention Detector</h3>
-            <p class="project-summary">
-              A major computer vision and engagement analytics project built to analyze classroom attention and
-              attentiveness metrics using facial detection and visual focus tracking algorithms.
-            </p>
-
-            <ul class="project-bullets">
-              <li><i class="fa-solid fa-angle-right text-green"></i> Real-time facial detection & focus orientation
-                tracking.</li>
-              <li><i class="fa-solid fa-angle-right text-green"></i> Automated engagement analytics generation for
-                educational insights.</li>
-              <li><i class="fa-solid fa-angle-right text-green"></i> Designed to assist instructors in identifying
-                student participation patterns.</li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">OpenCV</span>
-              <span class="tech-pill">Computer Vision</span>
-              <span class="tech-pill">Analytics</span>
-            </div>
-
-            <button class="btn btn-outline-cyan btn-full modal-trigger" data-modal="modal-learnlens">
-              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 03: BloodLink -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-case-id font-mono">CASE_ID: #03-BLOODLINK</div>
-            <div class="project-type-tag badge-emerald">ACADEMIC PROJECT</div>
-          </div>
-
-          <!-- Generative Vector SVG Graphic -->
-          <div class="project-graphic-box">
-            <svg viewBox="0 0 400 200" class="project-svg">
-              <rect width="400" height="200" fill="#131722" />
-              <path d="M200,50 C230,100 240,130 200,160 C160,130 170,100 200,50 Z" fill="none" stroke="#FF4655"
-                stroke-width="3" />
-              <path d="M160,110 L240,110" stroke="#00FF66" stroke-width="1.5" stroke-dasharray="3,3" />
-              <circle cx="200" cy="110" r="15" fill="none" stroke="#00E676" stroke-width="2" />
-              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">BLOODLINK
-                // EMERGENCY FINDER</text>
-            </svg>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">BloodLink — Blood Donor Finder Website</h3>
-            <p class="project-summary">
-              A web application project built to bridge the gap between urgent blood seekers and voluntary donors
-              through a clean, accessible digital platform.
-            </p>
-
-            <ul class="project-bullets">
-              <li><i class="fa-solid fa-angle-right text-green"></i> Donor registration and search interface filtered by
-                blood group.</li>
-              <li><i class="fa-solid fa-angle-right text-green"></i> Emergency contact dispatch mechanism with
-                responsive layout.</li>
-              <li><i class="fa-solid fa-angle-right text-green"></i> User-friendly frontend designed for fast access
-                during critical needs.</li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill">HTML5 / CSS3</span>
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Web App</span>
-            </div>
-
-            <button class="btn btn-outline-emerald btn-full modal-trigger" data-modal="modal-bloodlink">
-              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 04: Virtual Treasure Hunt Website -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-case-id font-mono">CASE_ID: #04-TREASUREHUNT</div>
-            <div class="project-type-tag badge-amber">ACADEMIC / HACKATHON</div>
-          </div>
-
-          <!-- Generative Vector SVG Graphic -->
-          <div class="project-graphic-box">
-            <svg viewBox="0 0 400 200" class="project-svg">
-              <rect width="400" height="200" fill="#0E1726" />
-              <polygon points="200,40 240,120 160,120" fill="none" stroke="#FFB800" stroke-width="2" />
-              <circle cx="200" cy="90" r="25" stroke="#00FF66" fill="none" stroke-width="1.5" />
-              <line x1="160" y1="150" x2="240" y2="150" stroke="#00E676" stroke-width="2" />
-              <text x="200" y="180" fill="#94A3B8" font-size="12" font-family="monospace" text-anchor="middle">TREASURE
-                HUNT // HACKATHON WEB APP</text>
-            </svg>
-          </div>
-
-          <div class="project-body">
-            <h3 class="project-title">Virtual Treasure Hunt Website</h3>
-            <p class="project-summary">
-              An interactive game web application designed for academic hackathons, featuring multi-stage puzzle
-              solving, clue progression, and dynamic user input validation.
-            </p>
-
-            <ul class="project-bullets">
-              <li><i class="fa-solid fa-angle-right text-amber"></i> Interactive challenge UI with clue-based
-                progression mechanics.</li>
-              <li><i class="fa-solid fa-angle-right text-amber"></i> Real-time client-side answer validation & score
-                tracking.</li>
-              <li><i class="fa-solid fa-angle-right text-amber"></i> Built under hackathon time constraints with
-                responsive feedback.</li>
-            </ul>
-
-            <div class="project-tech-stack">
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">HTML5</span>
-              <span class="tech-pill">Logic Games</span>
-            </div>
-
-            <button class="btn btn-outline-amber btn-full modal-trigger" data-modal="modal-treasurehunt">
-              <i class="fa-solid fa-expand"></i> CASE FILE DEEP DIVE
-            </button>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Academic Record Section -->
-  <section id="education" class="section-padding">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-tag">// 04 . ACADEMIC RECORDS</span>
-        <h2 class="section-title">VERIFIED EDUCATION TIMELINE</h2>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <div class="timeline">
-
-        <!-- Timeline Item 1: BCA -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3 class="timeline-degree text-green">Bachelor of Computer Application (BCA)</h3>
-              <span class="timeline-date font-mono">2023 — 2026 (EXPECTED)</span>
-            </div>
-            <div class="timeline-institution font-mono">
-              <i class="fa-solid fa-building-columns"></i> Al-Ameen College, Edathala | Affiliated with Mahatma Gandhi
-              University
-            </div>
-            <div class="timeline-grade-badge font-mono text-emerald">
-              <i class="fa-solid fa-certificate"></i> CGPA: 6.28 / Grade B
-            </div>
-            <p class="timeline-desc">
-              Comprehensive undergraduate program focusing on computer science fundamentals, software engineering,
-              programming paradigms, computer networking, database management systems, and cybersecurity concepts.
-            </p>
-            <div class="timeline-highlights">
-              <span class="tag">Networking</span>
-              <span class="tag">DBMS</span>
-              <span class="tag">Python</span>
-              <span class="tag">Cybersecurity Studies</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Timeline Item 2: Higher Secondary -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3 class="timeline-degree text-white">Higher Secondary Education (HSC)</h3>
-              <span class="timeline-date font-mono">2021 — 2023</span>
-            </div>
-            <div class="timeline-institution font-mono">
-              <i class="fa-solid fa-school"></i> Govt Boys Higher Secondary School, Aluva, Kerala
-            </div>
-            <div class="timeline-grade-badge font-mono text-green">
-              <i class="fa-solid fa-award"></i> ACADEMIC SCORE: 89%
-            </div>
-            <p class="timeline-desc">
-              Completed Higher Secondary education with distinction, demonstrating strong analytical and logical
-              reasoning skills foundational to computer science pursuits.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Certifications & Training Section -->
-  <section id="certifications" class="section-padding bg-console-navy">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-tag">// 05 . CERTIFICATIONS &amp; TRAINING</span>
-        <h2 class="section-title">CERTIFICATIONS &amp; TRAINING</h2>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <div class="certs-grid">
-
-
-        <!-- Certification Card: Certified Cyber Security Analyst (C3SA) -->
-        <article class="cert-card">
-          <div class="cert-card-header">
-            <div class="cert-provider-row">
-              <div class="cert-provider-logos">
-                <span class="cert-provider-name font-mono">Cyberwarfare Labs</span>
-              </div>
-              <span class="cert-status-badge badge-emerald font-mono"><i class="fa-solid fa-circle-check"></i>
-                CERTIFIED</span>
-            </div>
-          </div>
-
-          <div class="cert-card-body">
-            <h3 class="cert-title">Certified Cyber Security Analyst (C3SA)</h3>
-            <p class="cert-description">
-              Cybersecurity analyst certification covering core security analysis concepts, threat detection,
-              vulnerability assessment, security monitoring, and incident response fundamentals.
-            </p>
-
-            <div class="cert-meta-row font-mono">
-              <div class="cert-meta-item">
-                <i class="fa-solid fa-building text-green"></i>
-                <span>Cyberwarfare Labs</span>
-              </div>
-              <div class="cert-meta-item">
-                <i class="fa-solid fa-calendar-check text-green"></i>
-                <span>June 10, 2026</span>
-              </div>
-            </div>
-
-            <div class="cert-tags">
-              <span class="tag">Security Analysis</span>
-              <span class="tag">Threat Detection</span>
-              <span class="tag">Vulnerability</span>
-              <span class="tag">Incident Response</span>
-            </div>
-
-            <p class="cert-pending-note font-mono">
-              <i class="fa-solid fa-fingerprint"></i> ID: C3SA-6ac49c85058903f534f2afdd
-            </p>
-          </div>
-
-          <div class="cert-card-footer">
-            <button class="btn btn-outline-cyan btn-full cert-credential-btn modal-trigger" data-modal="modal-c3sa"
-              title="Credential ID: C3SA-6ac49c85058903f534f2afdd">
-              <i class="fa-solid fa-award"></i> VIEW CERTIFICATE
-            </button>
-          </div>
-        </article>
-
-        <!-- Certification Card: Certified Blue Team Fundamentals (BTF) -->
-        <article class="cert-card">
-          <div class="cert-card-header">
-            <div class="cert-provider-row">
-              <div class="cert-provider-logos">
-                <span class="cert-provider-name font-mono">Cyberwarfare Labs</span>
-              </div>
-              <span class="cert-status-badge badge-emerald font-mono"><i class="fa-solid fa-circle-check"></i>
-                CERTIFIED</span>
-            </div>
-          </div>
-
-          <div class="cert-card-body">
-            <h3 class="cert-title">Certified Blue Team Fundamentals (BTF)</h3>
-            <p class="cert-description">
-              Blue Team-focused certification covering defensive cybersecurity fundamentals, security monitoring, threat
-              detection, incident response, and defensive security operations.
-            </p>
-
-            <div class="cert-meta-row font-mono">
-              <div class="cert-meta-item">
-                <i class="fa-solid fa-building text-green"></i>
-                <span>Cyberwarfare Labs</span>
-              </div>
-              <div class="cert-meta-item">
-                <i class="fa-solid fa-calendar-check text-green"></i>
-                <span>June 10, 2026</span>
-              </div>
-            </div>
-
-            <div class="cert-tags">
-              <span class="tag">Blue Team</span>
-              <span class="tag">Defensive Security</span>
-              <span class="tag">Security Monitoring</span>
-              <span class="tag">Incident Response</span>
-            </div>
-
-            <p class="cert-pending-note font-mono">
-              <i class="fa-solid fa-fingerprint"></i> ID: BTF-6ac4a5715993d8c92820e192
-            </p>
-          </div>
-
-          <div class="cert-card-footer">
-            <button class="btn btn-outline-cyan btn-full cert-credential-btn modal-trigger" data-modal="modal-btf"
-              title="Credential ID: BTF-6ac4a5715993d8c92820e192">
-              <i class="fa-solid fa-award"></i> VIEW CERTIFICATE
-            </button>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Contact Section -->
-  <section id="contact" class="section-padding">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-tag">// 06 . CONTACT</span>
-        <h2 class="section-title">GET IN TOUCH</h2>
-        <div class="section-accent-line"></div>
-      </div>
-
-      <div class="contact-grid">
-        <!-- Contact Target Cards -->
-        <div class="contact-cards">
-          <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="contact-card"
-            target="_blank" rel="noopener noreferrer">
-            <div class="card-icon text-green"><i class="fa-solid fa-envelope"></i></div>
-            <div class="card-details">
-              <span class="card-label font-mono">PRIMARY EMAIL (CLICK TO DISPATCH)</span>
-              <span class="card-val font-mono">nadeen0x@gmail.com</span>
-            </div>
-            <i class="fa-solid fa-arrow-right card-arrow"></i>
-          </a>
-
-          <a href="https://linkedin.com/in/nadeen07" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="card-icon text-green"><i class="fa-brands fa-linkedin"></i></div>
-            <div class="card-details">
-              <span class="card-label font-mono">LINKEDIN PROFILE</span>
-              <span class="card-val font-mono">linkedin.com/in/nadeen07</span>
-            </div>
-            <i class="fa-solid fa-arrow-right card-arrow"></i>
-          </a>
-
-          <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="card-icon text-green"><i class="fa-brands fa-github"></i></div>
-            <div class="card-details">
-              <span class="card-label font-mono">GITHUB REPOSITORIES</span>
-              <span class="card-val font-mono">github.com/nadeeen7</span>
-            </div>
-            <i class="fa-solid fa-arrow-right card-arrow"></i>
-          </a>
-
-          <div class="location-box font-mono">
-            <i class="fa-solid fa-location-crosshairs text-emerald"></i>
-            <span>LOCATION: KOCHI, KERALA, INDIA</span>
-          </div>
-        </div>
-
-        <!-- Dispatch Simulator Form -->
-        <div class="contact-form-wrapper">
-          <div class="form-header font-mono">
-            <i class="fa-solid fa-paper-plane text-green"></i> Send a Message
-          </div>
-
-          <form id="contact-form" class="cyber-form">
-            <div class="form-group">
-              <label for="form-name" class="font-mono">Name *</label>
-              <input type="text" id="form-name" required placeholder="Enter your full name">
-            </div>
-
-            <div class="form-group">
-              <label for="form-email" class="font-mono">Email *</label>
-              <input type="email" id="form-email" required placeholder="name@organization.com">
-            </div>
-
-            <div class="form-group">
-              <label for="form-subject" class="font-mono">Subject</label>
-              <input type="text" id="form-subject" placeholder="e.g. Internship Inquiry / Project Discussion">
-            </div>
-
-            <div class="form-group">
-              <label for="form-message" class="font-mono">MESSAGE *</label>
-              <textarea id="form-message" rows="4" required placeholder="message"></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-solid-green btn-full">
-              <i class="fa-solid fa-paper-plane"></i> TRANSMIT MESSAGE
-            </button>
-          </form>
-
-          <div id="form-toast" class="form-toast hidden">
-            <i class="fa-solid fa-circle-check text-emerald"></i> <span id="toast-text">Message transmitted
-              successfully!</span>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a href="mailto:nadeen0x@gmail.com?subject=Inquiry%20-%20Nadeen%20A.%20N."
+              class="btn btn-primary">nadeen0x@gmail.com</a>
+            <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary">Connect on LinkedIn</a>
+            <a href="contact.html" class="btn btn-secondary">Open contact form</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer (Reference Model: Centered Monogram + Social Icons + Nav Links + Copyright) -->
-  <footer class="cyber-footer">
-    <div class="footer-inner">
+  </main>
 
-      <!-- Professional Footer Wordmark -->
-      <a href="#hero" class="footer-wordmark">
-        <i class="fa-solid fa-shield-halved footer-wordmark-icon"></i>
-        <div class="footer-wordmark-text">
-          <span class="footer-wordmark-name">NADEEN A N</span>
-          <span class="footer-wordmark-role font-mono">Aspiring SOC / Blue Team Analyst</span>
-        </div>
-      </a>
-
-      <!-- Social Icon Row -->
-      <div class="footer-social">
-        <a href="https://linkedin.com/in/nadeen07" target="_blank" rel="noopener noreferrer" class="footer-social-icon"
-          aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer" class="footer-social-icon"
-          aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="mailto:nadeen0x@gmail.com?subject=Hiring%20Inquiry%20-%20Nadeen%20A%20N" class="footer-social-icon"
-          aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="profile.jpg?v=3" alt="Nadeen A. N.">
+        <span>&copy; <span id="current-year">2026</span> Nadeen A. N. | Kochi, Kerala, India</span>
       </div>
-
-      <!-- Footer Nav Links -->
-      <nav class="footer-nav font-mono">
-        <a href="#about" class="footer-nav-link">About</a>
-        <a href="#skills" class="footer-nav-link">Skills</a>
-        <a href="#projects" class="footer-nav-link">Projects</a>
-        <a href="#education" class="footer-nav-link">Education</a>
-        <a href="#certifications" class="footer-nav-link">Certifications</a>
-        <a href="#contact" class="footer-nav-link">Contact</a>
-      </nav>
-
-      <!-- Divider -->
-      <div class="footer-divider"></div>
-
-      <!-- Copyright -->
-      <p class="footer-copy font-mono">&copy; 2026 Nadeen A N. All Rights Reserved.</p>
-
+      <div class="footer-right">
+        <a href="mailto:nadeen0x@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Modal 1: VaultX -->
-  <div id="modal-vaultx" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-violet">// CASE FILE #01</span>
-        <h3>VaultX — Secure Banking Platform & SIEM</h3>
-      </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid font-mono">
-          <div><strong>TYPE:</strong> Cybersecurity SIEM Platform</div>
-          <div><strong>TECH:</strong> React, Python Flask, PostgreSQL</div>
-          <div><strong>FOCUS:</strong> Detection Engineering & SOC Analysis</div>
-        </div>
-        <hr class="modal-divider">
-        <h4>Project Overview & Capabilities:</h4>
-        <p>
-          VaultX is a security-focused banking platform with an integrated Security Information and Event Management
-          (SIEM) dashboard. It generates and analyzes security-related authentication and transaction events, allowing
-          security analysts to investigate suspicious activities like brute-force attacks and impossible travel.
-        </p>
-        <h4>Key Technical Features:</h4>
-        <ul>
-          <li><strong>Threat Detection:</strong> Logic to detect brute-force login attempts and impossible travel
-            scenarios based on IP geolocation.</li>
-          <li><strong>Security Monitoring Dashboard:</strong> Visualizes event telemetry, failed login spikes, and
-            threat alerts for SOC analysis.</li>
-          <li><strong>Incident Workflow:</strong> Includes alert acknowledgement capabilities and maps detections to the
-            MITRE ATT&CK framework.</li>
-          <li><strong>Full-Stack Architecture:</strong> Modern React frontend, Python Flask REST API, and PostgreSQL.
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 2: Forensic Security -->
-  <div id="modal-forensic" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-amber">// CASE FILE #02 [ IN PROGRESS ]</span>
-        <h3>Forensic Security — Blockchain Evidence Management</h3>
-      </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid font-mono">
-          <div><strong>TYPE:</strong> Forensic Evidence Platform</div>
-          <div><strong>TECH:</strong> Python, React, Web3.py, Solidity</div>
-          <div><strong>FOCUS:</strong> Chain of Custody & Integrity</div>
-        </div>
-        <hr class="modal-divider">
-        <h4>Project Status: <span class="text-amber">Currently in Development</span></h4>
-        <p>
-          I am actively building this cybersecurity-focused platform to explore how blockchain technology can secure forensic evidence records. The goal is to maintain absolute evidence integrity and strict chain-of-custody workflows across various entities such as police, hospitals, and laboratories.
-        </p>
-        <h4>Target Security Features:</h4>
-        <ul>
-          <li><strong>Immutable Records:</strong> Blockchain-based evidence logging to prevent tampering and ensure verifiable chain of custody.</li>
-          <li><strong>Access Control:</strong> Role-based access and authentication ensuring only authorized entities interact with case files.</li>
-          <li><strong>Audit Trails:</strong> Comprehensive audit logging for all interactions and reports.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 3: LearnLens -->
-  <div id="modal-learnlens" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-green">// CASE FILE #02</span>
-        <h3>LearnLens — AI Classroom Attention Detector</h3>
-      </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid font-mono">
-          <div><strong>TYPE:</strong> Academic Project</div>
-          <div><strong>TECH:</strong> Python, OpenCV, Computer Vision</div>
-          <div><strong>FOCUS:</strong> Engagement Analytics</div>
-        </div>
-        <hr class="modal-divider">
-        <h4>Project Overview & Capabilities:</h4>
-        <p>
-          LearnLens is a major academic project aimed at automating classroom engagement monitoring using computer
-          vision. By identifying facial orientation, eye gaze indicators, and head posture, the application provides
-          objective analytics regarding student attentiveness during lectures.
-        </p>
-        <h4>Key Technical Features:</h4>
-        <ul>
-          <li>Facial landmark detection and movement tracking using OpenCV.</li>
-          <li>Attention scoring metrics calculation based on gaze direction.</li>
-          <li>Structured data reporting for academic review and teaching optimization.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 3: BloodLink -->
-  <div id="modal-bloodlink" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-emerald">// CASE FILE #03</span>
-        <h3>BloodLink — Blood Donor Finder Website</h3>
-      </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid font-mono">
-          <div><strong>TYPE:</strong> Academic Project</div>
-          <div><strong>TECH:</strong> HTML5, CSS3, JavaScript</div>
-          <div><strong>FOCUS:</strong> Web Application & Emergency Finder</div>
-        </div>
-        <hr class="modal-divider">
-        <h4>Project Overview & Capabilities:</h4>
-        <p>
-          BloodLink is a web-based community donor network application designed to connect blood seekers with nearby
-          registered voluntary donors. It provides a simple, high-accessibility UI for urgent blood requests.
-        </p>
-        <h4>Key Technical Features:</h4>
-        <ul>
-          <li>Categorized donor search filters by blood type and location.</li>
-          <li>Direct contact dispatch shortcuts for rapid emergency communication.</li>
-          <li>Responsive mobile-first layout built using clean standard web technologies.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 4: Treasure Hunt -->
-  <div id="modal-treasurehunt" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-amber">// CASE FILE #04</span>
-        <h3>Virtual Treasure Hunt Website</h3>
-      </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid font-mono">
-          <div><strong>TYPE:</strong> Academic / Hackathon</div>
-          <div><strong>TECH:</strong> JavaScript, HTML5, CSS3</div>
-          <div><strong>FOCUS:</strong> Interactive Puzzle Game</div>
-        </div>
-        <hr class="modal-divider">
-        <h4>Project Overview & Capabilities:</h4>
-        <p>
-          Developed for an academic hackathon event, this web app delivers a multi-stage interactive puzzle game where
-          participants decipher cybersecurity clues, solve riddles, and progress through security-themed stages.
-        </p>
-        <h4>Key Technical Features:</h4>
-        <ul>
-          <li>Dynamic riddle validation and stage unlock logic in JavaScript.</li>
-          <li>Real-time score tracking and feedback UI.</li>
-          <li>Cyberpunk aesthetics with custom CSS transitions and timer hooks.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  </div>
-  </div>
-  </div>
-
-  <!-- Modal 5: C3SA Certificate -->
-  <div id="modal-c3sa" class="modal-overlay">
-    <div class="modal-box" style="max-width: 800px;">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-cyan">// CERTIFICATE VIEW</span>
-        <h3>Certified Cyber Security Analyst (C3SA)</h3>
-      </div>
-      <div class="modal-body" style="text-align: center;">
-        <img src="certificate/c3sa-cert.png.png" alt="C3SA Certificate"
-          style="max-width: 100%; border: 1px solid #334155; border-radius: 8px;">
-        <div style="margin-top: 15px; font-family: monospace; color: #94A3B8;">
-          ID: C3SA-6ac49c85058903f534f2afdd
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 6: BTF Certificate -->
-  <div id="modal-btf" class="modal-overlay">
-    <div class="modal-box" style="max-width: 800px;">
-      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-header font-mono">
-        <span class="text-cyan">// CERTIFICATE VIEW</span>
-        <h3>Certified Blue Team Fundamentals (BTF)</h3>
-      </div>
-      <div class="modal-body" style="text-align: center;">
-        <img src="certificate/btf-cert.png.png" alt="BTF Certificate"
-          style="max-width: 100%; border: 1px solid #334155; border-radius: 8px;">
-        <div style="margin-top: 15px; font-family: monospace; color: #94A3B8;">
-          ID: BTF-6ac4a5715993d8c92820e192
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main JavaScript File -->
   <script src="script.js"></script>
 </body>
 

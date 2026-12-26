@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARMA Case Study | Nadeen A. N.</title>
+  <meta name="description" content="Case study for MARMA — API Security Testing Framework by Nadeen A. N.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141913'/%3E%3Ctext x='14' y='45' font-family='sans-serif' font-weight='700' font-size='36' fill='%23F2ECE0'%3EN%3C/text%3E%3Ccircle cx='48' cy='41' r='4.5' fill='%239DB082'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Nadeen A. N. Home">Nadeen<span class="wordmark-dot">.</span></a>
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer"
+          class="nav-github-btn nav-github-desktop">GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <a href="projects.html" class="case-breadcrumb">← Back to Projects</a>
+        <span class="eyebrow">Case Study 01 · API Security &amp; VAPT</span>
+        <h1 class="page-title">MARMA — API Security Testing Framework</h1>
+        <p class="page-lead">
+          A local-first automated API Vulnerability Assessment and Penetration Testing (VAPT) framework combining
+          deterministic OWASP API Top 10 (2023) checks, attack-chain visualization, risk scorecards, and local Ollama
+          AI remediation assistance.
+        </p>
+
+        <div class="case-meta-strip">
+          <div>
+            <span class="case-meta-label">Category</span>
+            <span class="case-meta-val">API Security &amp; VAPT</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Status</span>
+            <span class="case-meta-val">Developed</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Primary Stack</span>
+            <span class="case-meta-val">Python, FastAPI, React, TS</span>
+          </div>
+          <div>
+            <span class="case-meta-label">Repository</span>
+            <a href="https://github.com/nadeeen7/marma" target="_blank" rel="noopener noreferrer"
+              class="text-link">github.com/nadeeen7/marma ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-body">
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">A.</span> Project Overview</h2>
+          <p>
+            MARMA is a local-first, automated API security assessment framework designed to help developers and security
+            engineers discover API attack surfaces, run deterministic security checks, prioritize findings with
+            risk-based scorecards, and understand remediation steps through a centralized web workbench.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">B.</span> Problem Statement</h2>
+          <p>
+            Modern REST and GraphQL APIs frequently expose sensitive application logic and data. Inadequate
+            authentication, Broken Object Level Authorization (BOLA), permissive CORS policies, missing rate limits,
+            and misconfigured HTTP security headers introduce high-impact risks. Security teams need a unified,
+            repeatable workflow that ingests API specifications, enforces strict target authorization, and produces
+            clear remediation guidance without leaking secrets to external cloud AI services.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">C.</span> Architecture</h2>
+          <p>
+            MARMA pairs a React + TypeScript + Vite + Tailwind CSS workbench with a FastAPI REST/SSE backend,
+            PostgreSQL persistence, a plugin-based Python scanning engine (`engine/` + `marma` CLI) containing 23
+            deterministic check plugins, and an optional local Ollama integration (`llama3.1:8b` / `qwen2.5-coder:7b`).
+          </p>
+          <div class="arch-diagram-box">
+            <svg viewBox="0 0 760 220" fill="none" aria-label="MARMA system architecture diagram">
+              <rect x="16" y="34" width="160" height="148" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="96" y="64" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" text-anchor="middle">React + TS UI</text>
+              <text x="96" y="88" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Vite · Tailwind CSS</text>
+              <text x="96" y="116" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">Scorecards · Attack Graph</text>
+              <text x="96" y="136" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">SSE Live Scan Stream</text>
+
+              <path d="M176 108 H224" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="224,104 232,108 224,112" fill="#A4B38A" />
+
+              <rect x="232" y="34" width="175" height="148" rx="10" fill="#1C221A" stroke="#A4B38A" />
+              <text x="319" y="64" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" text-anchor="middle">FastAPI Backend</text>
+              <text x="319" y="88" fill="#A4B38A" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">REST + SSE · Scope Lock</text>
+              <text x="319" y="116" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">Fernet Auth Profiles</text>
+              <text x="319" y="136" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="11" text-anchor="middle">OpenAPI / Postman / HAR</text>
+
+              <path d="M407 76 H455" stroke="#A4B38A" stroke-width="1.5" />
+              <polygon points="455,72 463,76 455,80" fill="#A4B38A" />
+              <path d="M407 146 H455" stroke="#8F9F76" stroke-width="1.5" />
+              <polygon points="455,142 463,146 455,150" fill="#8F9F76" />
+
+              <rect x="463" y="24" width="140" height="86" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="533" y="54" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">23 Scan Plugins</text>
+              <text x="533" y="76" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">OWASP API Top 10</text>
+              <text x="533" y="94" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">BOLA · JWT · CORS · Rate</text>
+
+              <rect x="463" y="122" width="140" height="74" rx="10" fill="#1C221A" stroke="#30382B" />
+              <text x="533" y="152" fill="#F2EDE1" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">PostgreSQL</text>
+              <text x="533" y="174" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Findings · Traffic Logs</text>
+
+              <path d="M603 67 H638" stroke="#D9A53A" stroke-width="1.5" stroke-dasharray="4 3" />
+              <rect x="638" y="34" width="106" height="148" rx="10" fill="#1C221A" stroke="#D9A53A" stroke-opacity="0.6" />
+              <text x="691" y="74" fill="#D9A53A" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Local Ollama</text>
+              <text x="691" y="98" fill="#A0A698" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">Optional AI</text>
+              <text x="691" y="122" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">Explanations &amp;</text>
+              <text x="691" y="138" fill="#B9BBAF" font-family="Manrope, sans-serif" font-size="10" text-anchor="middle">Remediation</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">D.</span> Key Features</h2>
+          <ul class="detail-bullets">
+            <li><strong>API Security Assessment:</strong> OpenAPI 3.0/3.1 &amp; Swagger 2.0 (JSON/YAML), Postman v2.0/v2.1, HAR, GraphQL introspection, BOLA testing, JWT &amp; auth assessment, CORS analysis, HTTP security-header assessment, and rate-limiting checks.</li>
+            <li><strong>Security Intelligence:</strong> A–F security scorecards, risk grading, OWASP API Top 10 (2023) &amp; CWE coverage tracking, finding fingerprinting and deduplication, and attack-chain visualization.</li>
+            <li><strong>AI-Powered Security Assistance:</strong> Context-aware vulnerability explanations and remediation suggestions via local Ollama integration with secret/PII redaction.</li>
+            <li><strong>Reporting &amp; Management:</strong> Centralized dashboard, scan comparison, and exports in HTML, PDF, JSON, SARIF 2.1.0, CSV, and Markdown.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">E.</span> Technology Stack</h2>
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h4>Backend &amp; Engine</h4>
+              <div class="work-tags">
+                <span class="badge">Python</span>
+                <span class="badge">FastAPI</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">OpenAPI / Swagger</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Frontend</h4>
+              <div class="work-tags">
+                <span class="badge">React</span>
+                <span class="badge">TypeScript</span>
+                <span class="badge">Vite</span>
+                <span class="badge">Tailwind CSS</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>AI &amp; Testing</h4>
+              <div class="work-tags">
+                <span class="badge">Ollama (Local)</span>
+                <span class="badge">Pytest</span>
+                <span class="badge">Fernet Encryption</span>
+                <span class="badge">SARIF 2.1.0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">F.</span> My Contributions</h2>
+          <ul class="detail-bullets">
+            <li>Designed and developed the full-stack API security assessment workbench and FastAPI backend.</li>
+            <li>Implemented deterministic API security scan workflows, vulnerability classification, and risk scoring.</li>
+            <li>Integrated local Ollama AI for plain-language vulnerability explanations and remediation guidance.</li>
+            <li>Built frontend dashboards, SSE progress streaming, and automated Pytest and frontend test suites.</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">G.</span> Security Implementation</h2>
+          <p>
+            MARMA enforces authorization-first safety controls: active discovery and scans are blocked by default until
+            a target is explicitly authorized (`authorized_confirmed = true`) and constrained to an `allowed_hosts` scope
+            lock. Stored authentication credentials (`Bearer`, `JWT`, `API Key`, `Basic`) are encrypted with Fernet,
+            and report/AI pipelines apply secret and PII redaction.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">H.</span> Testing &amp; Results</h2>
+          <p>
+            The repository includes a Pytest suite, frontend tests, benchmarks, and a GitHub Actions CI workflow
+            (`.github/workflows/ci.yml`) validating deterministic check behavior and API ingestion workflows locally.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">I.</span> Challenges &amp; Solutions</h2>
+          <p>
+            <strong>Challenge:</strong> Testing multi-user authorization flaws (such as BOLA) reliably without relying on
+            unpredictable LLM guesses or exposing credentials.<br>
+            <strong>Solution:</strong> Separated detection from AI entirely—all findings are produced by deterministic
+            HTTP checks across encrypted multi-role auth profiles, while local Ollama runs strictly after detection on
+            redacted finding metadata.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">J.</span> Project Status</h2>
+          <p>
+            <strong>Developed.</strong> Core specification ingestion, 23 scan plugins, scorecards, attack-chain
+            visualization, and local Ollama explanations are implemented and integrated.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <h2 class="case-block-title"><span class="case-block-num">K.</span> Source Code</h2>
+          <div class="work-actions">
+            <a href="https://github.com/nadeeen7/marma" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary">View GitHub Repository ↗</a>
+            <a href="projects.html" class="btn btn-secondary">All Projects</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="profile.jpg?v=3" alt="Nadeen A. N.">
+        <span>&copy; <span id="current-year">2026</span> Nadeen A. N. | Kochi, Kerala, India</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:nadeen0x@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

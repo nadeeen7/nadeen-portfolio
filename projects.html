@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Nadeen A. N.</title>
+  <meta name="description"
+    content="Cybersecurity and software engineering projects by Nadeen A. N.: MARMA, CIPHORA, VaultX, PATROLMAN, and EduSense with GitHub repositories and case studies.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141913'/%3E%3Ctext x='14' y='45' font-family='sans-serif' font-weight='700' font-size='36' fill='%23F2ECE0'%3EN%3C/text%3E%3Ccircle cx='48' cy='41' r='4.5' fill='%239DB082'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Nadeen A. N. Home">Nadeen<span class="wordmark-dot">.</span></a>
+      <div class="nav-right">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer"
+          class="nav-github-btn nav-github-desktop">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Selected Work</span>
+        <h1 class="page-title">Security, applied.</h1>
+        <p class="page-lead">
+          Five documented projects spanning API security testing, blockchain-anchored digital forensics, banking
+          security monitoring, automated vulnerability assessment, and real-time computer vision.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All (5)</button>
+          <button type="button" class="filter-btn" data-filter="vapt">API &amp; VAPT</button>
+          <button type="button" class="filter-btn" data-filter="forensics-siem">Forensics &amp; SIEM</button>
+          <button type="button" class="filter-btn" data-filter="vision">AI &amp; Computer Vision</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container projects-grid-2col" style="margin-top: 0;">
+
+        <!-- 1. MARMA -->
+        <article class="work-card" id="marma" data-category="vapt" style="grid-column: 1 / -1;">
+          <div class="work-header-row">
+            <span class="work-index">01 | API Security &amp; VAPT · Featured</span>
+            <span class="status-pill">Developed</span>
+          </div>
+          <h2 class="work-title">MARMA — API Security Testing Framework</h2>
+          <p class="work-desc">
+            Local-first automated API VAPT framework combining a FastAPI + PostgreSQL backend, React/TypeScript
+            workbench, and 23 deterministic OWASP API Top 10 (2023) scan plugins. Supports OpenAPI/Swagger, Postman,
+            HAR, GraphQL, BOLA/JWT testing, A–F scorecards, attack-chain graphs, and optional local Ollama AI
+            explanations.
+          </p>
+          <div class="work-tags">
+            <span class="badge">Python / FastAPI</span>
+            <span class="badge">React &amp; TypeScript</span>
+            <span class="badge">Tailwind CSS</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">Ollama</span>
+            <span class="badge">Pytest</span>
+          </div>
+          <div class="work-footer">
+            <div class="work-actions">
+              <a href="case-marma.html" class="btn btn-primary btn-sm">View Case Study</a>
+              <a href="https://github.com/nadeeen7/marma" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm">View GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. CIPHORA -->
+        <article class="work-card" id="ciphora" data-category="forensics-siem">
+          <div class="work-header-row">
+            <span class="work-index">02 | Digital Forensics &amp; Blockchain · Featured</span>
+            <span class="status-pill">Completed · Verified</span>
+          </div>
+          <h2 class="work-title">CIPHORA — Digital Forensics &amp; Evidence Management System</h2>
+          <p class="work-desc">
+            Multi-role digital forensic evidence platform connecting Police, Hospitals, Doctors, Forensic Labs, and
+            Admins. Enforces SHA-256 integrity verification, dual-authorization custody handshakes, and Ethereum
+            blockchain anchoring via Ganache and Ethers.js.
+          </p>
+          <div class="work-tags">
+            <span class="badge">Python / Flask</span>
+            <span class="badge">React &amp; TypeScript</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">Ganache &amp; Ethers.js</span>
+          </div>
+          <div class="work-footer">
+            <div class="work-actions">
+              <a href="case-ciphora.html" class="btn btn-primary btn-sm">View Case Study</a>
+              <a href="https://github.com/nadeeen7/Ciphora" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm">View GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. VaultX -->
+        <article class="work-card" id="vaultx" data-category="forensics-siem">
+          <div class="work-header-row">
+            <span class="work-index">03 | Banking Security &amp; SIEM · Featured</span>
+            <span class="status-pill">Completed · Lab</span>
+          </div>
+          <h2 class="work-title">VaultX — Banking Security &amp; SIEM Platform</h2>
+          <p class="work-desc">
+            Dual-module banking simulation and SentinelSIEM platform with push-and-poll event collection, brute-force
+            login detection, IP geolocation and impossible-travel analysis, MITRE ATT&amp;CK mapping, Google Auth,
+            OTP, and JWT.
+          </p>
+          <div class="work-tags">
+            <span class="badge">Python / Flask</span>
+            <span class="badge">React &amp; Vite</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">MITRE ATT&amp;CK</span>
+          </div>
+          <div class="work-footer">
+            <div class="work-actions">
+              <a href="case-vaultx.html" class="btn btn-primary btn-sm">View Case Study</a>
+              <a href="https://github.com/nadeeen7/VaultX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm">View GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. PATROLMAN -->
+        <article class="work-card" id="patrolman" data-category="vapt">
+          <div class="work-header-row">
+            <span class="work-index">04 | Security Assessment &amp; Automation</span>
+            <span class="status-pill">Completed · 121 Tests</span>
+          </div>
+          <h2 class="work-title">PATROLMAN — Windows Security Assessment Platform</h2>
+          <p class="work-desc">
+            Windows-based security assessment platform integrating Nmap, WhatWeb, and OWASP ZAP into structured
+            assessment profiles through a centralized Flask backend, React 19 frontend, and SQLite database.
+          </p>
+          <div class="work-tags">
+            <span class="badge">Python / Flask</span>
+            <span class="badge">React 19</span>
+            <span class="badge">SQLite</span>
+            <span class="badge">Nmap &amp; ZAP</span>
+          </div>
+          <div class="work-footer">
+            <div class="work-actions">
+              <a href="case-patrolman.html" class="btn btn-primary btn-sm">View Case Study</a>
+              <a href="https://github.com/nadeeen7/patrolman" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm">View GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. EduSense -->
+        <article class="work-card" id="edusence" data-category="vision">
+          <div class="work-header-row">
+            <span class="work-index">05 | AI &amp; Computer Vision</span>
+            <span class="status-pill">Completed</span>
+          </div>
+          <h2 class="work-title">EduSense — AI-Powered Classroom Monitoring System</h2>
+          <p class="work-desc">
+            Real-time classroom monitoring system using MediaPipe FaceMesh facial landmark detection, WebRTC
+            peer-to-peer video streaming, Flask-SocketIO live updates, PostgreSQL storage, and JWT authentication.
+          </p>
+          <div class="work-tags">
+            <span class="badge">React &amp; Vite</span>
+            <span class="badge">Python / Flask</span>
+            <span class="badge">MediaPipe FaceMesh</span>
+            <span class="badge">WebRTC</span>
+          </div>
+          <div class="work-footer">
+            <div class="work-actions">
+              <a href="case-edusence.html" class="btn btn-primary btn-sm">View Case Study</a>
+              <a href="https://github.com/nadeeen7/edusence" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm">View GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="profile.jpg?v=3" alt="Nadeen A. N.">
+        <span>&copy; <span id="current-year">2026</span> Nadeen A. N. | Kochi, Kerala, India</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:nadeen0x@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/nadeen-an/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/nadeeen7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
